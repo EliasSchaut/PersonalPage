@@ -20,6 +20,8 @@ export const site = {
   description: "Elias Lorenz Schaut's personal website and portfolio",
   keywords: 'elias, lorenz, schaut, kit, karlsruhe',
   email: 'hi@schaut.dev',
+  /** dashboard of everything self-hosted (About page) */
+  hosting: 'https://schaut.app',
   /** shown in the imprint */
   imprintEmail: 'admin@schaut.dev',
   repo: 'https://github.com/EliasSchaut/PersonalPage',
