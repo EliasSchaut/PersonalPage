@@ -1,6 +1,6 @@
 ---
 title: Bday Metagame 24
-cover: /articles/covers/Metagame2024.png
+cover: /articles/covers/Metagame2024.jpg
 date: 2024-06-04
 description: About my metagame on my 24th birthday
 published: true

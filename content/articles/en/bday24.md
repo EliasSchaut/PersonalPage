@@ -1,6 +1,6 @@
 ---
 title: Bday 24
-cover: /articles/covers/Bday24.png
+cover: /articles/covers/Bday24.jpg
 date: 2024-06-04
 description: About my 24th birthday
 published: true

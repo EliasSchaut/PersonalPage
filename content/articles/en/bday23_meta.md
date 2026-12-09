@@ -1,6 +1,6 @@
 ---
 title: Bday Metagame 23
-cover: /articles/covers/Metagame2023.png
+cover: /articles/covers/Metagame2023.jpg
 date: 2023-06-04
 description: About my metagame on my 23rd birthday
 published: true
