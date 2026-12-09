@@ -35,8 +35,15 @@ content edited through [Sveltia CMS](https://github.com/sveltia/sveltia-cms).
 - Articles live in `content/articles/<locale>/<slug>.md` (`en`, `de`), pages in
   `content/<name>.<locale>.md`. Frontmatter: `title`, `description`, `cover`, `date`
   (`YYYY-MM-DD`), `published`, `tags`.
+- Projects (the six activity blocks on `/projects`) live in `content/projects/<locale>/<slug>.md`.
+  Frontmatter: `title`, `summary`, `cover`, `role`, `from`/`to`, `status`, `kind`, `size`,
+  `featured`, `order`, `tools` (ids from `src/lib/data/tools.ts`), `links`, `highlights`,
+  `articles`, `articleTags`, `related`. The body is the project's story.
 - Images/PDFs go to `static/articles/` and are referenced as `/articles/<file>`; covers to
-  `static/articles/covers/`.
+  `static/articles/covers/`. Project covers go to `static/projects/covers/`.
+- Bday / Metagame covers are generated: `pnpm covers` renders `Bday<yy>.jpg` and
+  `Metagame20<yy>.jpg` from the gradients in `scripts/generate-covers.mjs` (add a year there,
+  then run `pnpm covers <yy>`).
 - Content is rendered at build time (unified/remark/rehype). Inline HTML such as `<mark>` and
   `<br>` is allowed.
 - **Editing in the browser:** open `https://schaut.dev/admin/` and sign in with GitHub. Sveltia
