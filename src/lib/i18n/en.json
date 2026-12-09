@@ -1,27 +1,89 @@
 {
+  "about": {
+    "cv": "Download CV",
+    "facts": {
+      "doing": "Doing",
+      "doing_value": "Informatik M.Sc., working student",
+      "hosting": "Hosting",
+      "hosting_value": "~30 services on {link}",
+      "playing": "Playing",
+      "playing_value": "Godot, ESP32s and my 3D printer",
+      "running": "Running"
+    },
+    "journey": {
+      "akk_desc": "Volunteer weekly serving work at the Culture Café.",
+      "all": "All",
+      "andrena": "Working Student",
+      "andrena_desc": "andrena objects ag · Developer on the web team: I look after the homepage and other sites. That includes moving our development process to agentic workflows.",
+      "eezi_desc": "Tutor & HiWi work to support first-year students.",
+      "fsmi": "FSMI - Math & Computer Science Student Council",
+      "fsmi_desc": "Voluntary office hours and support at events. Responsibility for the student council breakfast.",
+      "hadiko_ev_desc": "Voluntary association work in the occupancy committee, roof top ministry, billiard ministry and work group public work. In addition, numerous voluntary hallway work for finances, the beverage ministry, hallway cleaning, hallway eating and hallway tournaments.",
+      "hadiko_vev": "HaDiKo Veranstaltungen e.V. Department K2",
+      "hadiko_vev_desc": "Voluntary association work and finances for countless social events.",
+      "iss": "Student Research Assistant (HiWi)",
+      "iss_org": "Informatics Study Program Services (ISS)",
+      "kit_gamejam": "KIT GameJam · founder & board",
+      "kit_gamejam_desc": "Founder and board member of the voluntary college group for the promotion of game development culture at Karlsruhe colleges.",
+      "level42": "Level 42 · founder & member",
+      "level42_desc": "Founder and member of the volunteer group that organises the master's O-Phase for Informatics & Maths at KIT.",
+      "lila_pause": "Lila Pause · main organiser 2020 – 2023",
+      "lila_pause_desc": "First-year O-Phase for Informatics & Maths, weekly regulars' table with occasional specials.",
+      "mannheim": "Activities Mannheim",
+      "mannheim_desc": "Member of the pupil advisory board of the Technoseums Mannheim 2015-2016. Pupil studying for two semesters at the University of Mannheim 2018. Participation in the brass orchestra of the music school. One-time participation in \"Jugend musiziert\" as piano accompaniment.",
+      "moll": "Activities Moll Gymnasium",
+      "moll_desc": "Participation in various orchestras/choirs every school year, from 2014 including mentor work. Robotics AG with FLL participation. Project manager during the project days about music history 2015.",
+      "title": "Journey",
+      "uni": "Informatik M.Sc.",
+      "uni_org": "Karlsruhe Institute of Technology (KIT)",
+      "volunteer": "Volunteering",
+      "work": "Work & study"
+    },
+    "lead": "I have studied in Karlsruhe since 2018. Alongside my degree, a lot of my time goes into volunteering: I show up for communities as a developer, as an organiser and often just as someone who pitches in. Almost every project on this site started there.",
+    "mail": "Mail",
+    "now": {
+      "ggj": "Global Game Jam 2027 in Karlsruhe",
+      "text": "Preparing the {ggj} and writing my master's thesis.",
+      "title": "Now",
+      "updated": "Updated {date}"
+    },
+    "principles": {
+      "0": {
+        "desc": "I love getting involved wherever people build something together. With us, an idea at the regulars' table quickly turns into an event, a website or a project everyone ends up proud of.",
+        "title": "Communities first"
+      },
+      "1": {
+        "desc": "Game jams taught me to scope small and actually finish. Since then I love trying new things and just tinkering: sometimes with software, sometimes with hardware, sometimes with something else entirely.",
+        "title": "Weekend projects"
+      },
+      "2": {
+        "desc": "From the soldering iron to about thirty services on my own server: I want to understand how the things I rely on work, and be able to fix them myself when they break.",
+        "title": "Own the stack"
+      }
+    },
+    "title": "Volunteer, developer, tinkerer.",
+    "toolbox": "Toolbox",
+    "toolbox_all": "All tools by group",
+    "toolbox_more": "+ {count} more",
+    "tools_lead": "What I code, host, make games and tinker with. To see what is currently running on my server, have a look at {link}.",
+    "tools_title": "Tools I actually reach for"
+  },
   "articles": {
-    "all_tags": "All tags",
     "back_to_articles": "Back to all articles",
-    "intro": "My collected thoughts, projects and inspirations - in chronological order.",
+    "intro": "Looking back at my birthdays, the metagames behind them and whatever else I picked up along the way. Newest first.",
     "next": "Next article",
     "prev": "Previous article",
     "published_on": "Published on",
     "reading_time": "{minutes} min read",
-    "return_overview": "Return to overview",
     "search": {
       "label": "Search articles",
       "no_results": "No articles match your search.",
       "placeholder": "Search articles …"
     },
-    "tag_not_found": "No entry's found for this tag ...",
     "tags": {
-      "count": "{count} articles",
-      "count_one": "1 article",
-      "intro": "Browse all articles by topic.",
-      "tagged": "Articles tagged with “{tag}”",
-      "title": "Topics"
+      "filter": "Filter by topic"
     },
-    "title": "Creative blog: Ideas, experiences and realisations.",
+    "title": "Written down so I don't forget.",
     "toc": "Contents"
   },
   "banner": {
@@ -86,63 +148,36 @@
       },
       "title": "Contact"
     },
-    "experiences": {
-      "andrena": {
-        "content": "Working Student"
-      },
-      "cv": "Download CV",
-      "iss": {
-        "content": "Student Research Assistant (HiWi)",
-        "organisation": "Informatics Study Program Services (ISS)"
-      },
-      "title": "My Experiences",
-      "uni": {
-        "content": "Informatik M.Sc.",
-        "organisation": "Karlsruher Institut for Technology (KIT)"
-      }
+    "explore": {
+      "about": "About",
+      "about_desc": "Who I am, what I volunteer for and what I like working with.",
+      "about_link": "More about me",
+      "articles": "Articles",
+      "articles_count": "{articles} articles, {tags} topics",
+      "articles_desc": "Retrospectives on birthdays as events, metagames and things I learned along the way.",
+      "projects": "Projects",
+      "projects_count": "All {count} projects",
+      "projects_desc": "What I'm building right now and what's already done: from game jams and O-Phases to websites, bots and homemade hardware.",
+      "title": "Explore"
     },
     "intro": {
-      "bio": "It's my mission to spread positivity wherever I go! I'm constantly creating ways to enhance the fun and productivity of the communities I'm involved in.",
-      "jobs": "Web/Game/Bot Developer • Creative Project Manager • Software Designer • Passionate Programmer",
+      "bio": "Software engineer from Karlsruhe. I don't take myself too seriously, I like to roll up my sleeves and build things simply because it's fun. Best of all is when other people end up having fun with them too.",
+      "cta_about": "About me",
+      "cta_projects": "See what I build",
       "my_name": "I'm Elias Lorenz Schaut",
-      "traits": {
-        "0": "🔭 I love to learn new things",
-        "1": "🌱 I build apps to improve communities",
-        "2": "🔓 I love to code open source",
-        "3": "🤔 I'm open to collaborate",
-        "4": "💬 I am full of creative ideas",
-        "5": "😄 I like to make people happy",
-        "6": "⚡ I am full of energy"
+      "slogans": {
+        "0": "Building tools for communities",
+        "1": "Organising game jams in Karlsruhe",
+        "2": "Self-hosting more than I should",
+        "3": "Building things with wires and buttons",
+        "4": "Shipping open source since 2018",
+        "5": "Welcoming first-years at KIT"
       }
     },
-    "journey": "My Journey",
-    "projects": {
-      "title": "Projects"
-    },
-    "skills": {
-      "title": "My Tools"
-    },
-    "work": {
-      "event": {
-        "akk_desc": "Volunteer weekly serving work at the Culture Café.",
-        "eezi_desc": "Tutor & HiWi work to support first-year students.",
-        "fsmi": "FSMI - Math & Computer Science Student Council",
-        "fsmi_desc": "Voluntary office hours and support at events. Responsibility for the student council breakfast.",
-        "hadiko_ev_desc": "Voluntary association work in the occupancy committee, roof top ministry, billiard ministry and work group public work. In addition, numerous voluntary hallway work for finances, the beverage ministry, hallway cleaning, hallway eating and hallway tournaments.",
-        "hadiko_vev": "HaDiKo Veranstaltungen e.V. Department K2",
-        "hadiko_vev_desc": "Voluntary association work and finances for countless social events.",
-        "kit_gamejam": "KIT GameJam - KIT college group ",
-        "kit_gamejam_desc": "Founder and board member of the voluntary college group for the promotion of game development culture at Karlsruhe colleges.",
-        "level42": "Level 42 - FSMI Master O-phase group",
-        "level42_desc": "Foundation of the volunteer group to welcome and introduce first-year Master's students.",
-        "lila_pause": "Lila Pause - FSMI O-phase group",
-        "lila_pause_desc": "Volunteer welcome & introduction of first-year students. Also weekly regulars' tables with occasional specials. 2020-2023 Main organizer.",
-        "mannheim": "Activities Mannheim",
-        "mannheim_desc": "Member of the pupil advisory board of the Technoseums Mannheim 2015-2016. Pupil studying for two semesters at the University of Mannheim 2018. Participation in the brass orchestra of the music school. One-time participation in \"Jugend musiziert\" as piano accompaniment.",
-        "moll": "Activities Moll Gymnasium",
-        "moll_desc": "Participation in various orchestras/choirs every school year, from 2014 including mentor work. Robotics AG with FLL participation. Project manager during the project days about music history 2015."
-      },
-      "title": "Activities"
+    "now": {
+      "featured_project": "Featured project",
+      "latest_article": "Latest article",
+      "title": "Right now"
     }
   },
   "imprint": {
@@ -169,6 +204,9 @@
     "error_invalid": "Please enter a valid e-mail address and accept the privacy policy.",
     "error_rate": "Too many requests. Please try again in a few minutes.",
     "intro": "Get an e-mail whenever a new article is published. No spam, unsubscribe anytime.",
+    "lang_de": "German",
+    "lang_en": "English",
+    "language": "Articles in",
     "sending": "Subscribing …",
     "submit": "Subscribe",
     "success": "Almost done! Please confirm your subscription via the e-mail we just sent you.",
@@ -198,17 +236,49 @@
     "title": "Privacy"
   },
   "projects": {
-    "intro": "Over the past few years, I've worked on some smaller or larger projects. However, I am particularly proud of the projects listed here! If you're interested, just take a closer look at the code. Everything is open-source!",
-    "subcontents": {
-      "bdayhero": "A hero page like teaser and invitation for my bday",
-      "discordbots": "(Discontinued) A collection of discord bots for various purposes",
-      "discorddungeon": "(Event) An epic puzzle adventure centred around Discord",
-      "karaokelist": "A full stack management website for available karaoke songs",
-      "snakearena": "(Event) A german java code contest for a variant of the game snake",
-      "watchvote": "(WIP) A full stack management application for proposing and voting movies for cyclical movie events",
-      "webbeginnings": "(Discontinued) My first web projects",
-      "winvite": "(Discontinued) A full stack management tool to create public available invites as website"
+    "archive": {
+      "desc": "WatchVote, Winvite, SnakeArena, legacy.schaut.dev and everything else that is archived but still online.",
+      "link": "GitHub",
+      "title": "Older repos"
     },
-    "title": "My projects to strengthen communities."
+    "articles": "Articles",
+    "articles_all": "All articles tagged “{tag}”",
+    "articles_count": "{count} articles",
+    "articles_one": "1 article",
+    "back": "All projects",
+    "facts": "Facts",
+    "filter": {
+      "all": "All",
+      "building": "Building",
+      "organising": "Organising",
+      "tinkering": "Tinkering"
+    },
+    "highlights": "Highlights",
+    "intro": "Six areas I've been having fun in for years: from organising game jams and O-Phases to websites, bots and tinkering with hardware. Behind every tile is the story, with links and tools.",
+    "no_articles": "No articles yet.",
+    "period": "Period",
+    "project": "Project",
+    "related": "Related",
+    "role": "Role",
+    "status": {
+      "active": "Active",
+      "archived": "Archived",
+      "paused": "Paused"
+    },
+    "status_label": "Status",
+    "story": "Story",
+    "title": "What I get up to.",
+    "tools": "Tools used & learned"
+  },
+  "tools": {
+    "groups": {
+      "everyday": "Everyday",
+      "gamedev": "Game dev",
+      "hardware": "Hardware",
+      "infra": "Infra & self-hosting",
+      "languages": "Languages",
+      "web": "Web"
+    },
+    "hosting_live": "Live on schaut.app"
   }
 }

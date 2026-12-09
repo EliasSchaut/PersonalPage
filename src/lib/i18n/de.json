@@ -1,27 +1,89 @@
 {
+  "about": {
+    "cv": "CV herunterladen",
+    "facts": {
+      "doing": "Aktuell",
+      "doing_value": "Informatik M.Sc., Werkstudent",
+      "hosting": "Hoste",
+      "hosting_value": "~30 Dienste auf {link}",
+      "playing": "Spiele mit",
+      "playing_value": "Godot, ESP32s und meinem 3D-Drucker",
+      "running": "Organisiere"
+    },
+    "journey": {
+      "akk_desc": "Ehrenamtliche wöchentliche Ausschankarbeiten im Kultur-Café.",
+      "all": "Alles",
+      "andrena": "Werkstudent",
+      "andrena_desc": "andrena objects ag · Entwickler im Webteam: Ich kümmere mich um die Homepage und weitere Seiten. Dazu gehört auch, unseren Entwicklungsprozess auf agentisches Arbeiten umzustellen.",
+      "eezi_desc": "Tutor & HiWi Arbeiten zur Unterstützung der Studienanfänger.",
+      "fsmi": "FSMI - Fachschaft Mathe & Informatik",
+      "fsmi_desc": "Ehrenamtliche Sprechstunde und Unterstützung bei Events. Verantwortung für das Fachschaftsfrühstück.",
+      "hadiko_ev_desc": "Ehrenamtliche Vereinsarbeiten im Belegungsausschuss, Dachterrassenministerium, Billardministerium und AK Öffentlichkeitsarbeit. Zusätzlich etliche ehrenamtliche Flurarbeiten für Finanzen, Getränkeministerium, Flurputz, Fluressen und Flurturnieren.",
+      "hadiko_vev": "HaDiKo Veranstaltungen e.V. Abteilung K2",
+      "hadiko_vev_desc": "Ehrenamtliche Vereinsarbeiten und Finanzen für unzählige soziale Veranstaltungen.",
+      "iss": "Studentische Hilfskraft (HiWi)",
+      "iss_org": "Informatik Studiengang Service (ISS)",
+      "kit_gamejam": "KIT GameJam · Gründer & Vorstand",
+      "kit_gamejam_desc": "Gründer und Vorstand der ehrenamtlichen Hochschulgruppe zur Förderung der Spieleentwicklungskultur an Karlsruher Hochschulen.",
+      "level42": "Level 42 · Gründer & Mitglied",
+      "level42_desc": "Gründer und Mitglied der ehrenamtlichen Gruppe, die die Master-O-Phase für Informatik & Mathe am KIT organisiert.",
+      "lila_pause": "Lila Pause · Hauptorganisator 2020 – 2023",
+      "lila_pause_desc": "Ersti-O-Phase für Informatik & Mathe, wöchentlicher Stammtisch mit gelegentlichen Specials.",
+      "mannheim": "Tätigkeiten Mannheim",
+      "mannheim_desc": "Beisitzender des Schülerbeirats des Technoseums Mannheim 2015-2016. Schülerstudium über zwei Semester an der Universität Mannheim 2018. Teilnahme am Blasorchester der Musikschule. Einmalige Teilnahme Jugend musiziert als Klavierbegleitung.",
+      "moll": "Tätigkeiten Moll Gymnasium",
+      "moll_desc": "Teilnahme an diversen Orchestern/Chören jedes Schuljahr, ab 2014 inklusive Mentor-Arbeit. Robotik AG mit Teilnahme FLL. Projektleiter im Rahmen der Projekttage über Musikgeschichte 2015.",
+      "title": "Werdegang",
+      "uni": "Informatik M.Sc.",
+      "uni_org": "Karlsruher Institut für Technologie (KIT)",
+      "volunteer": "Ehrenamt",
+      "work": "Arbeit & Studium"
+    },
+    "lead": "Ich studiere seit 2018 in Karlsruhe. Neben dem Studium steckt viel von meiner Zeit im Ehrenamt: Ich setze mich für Communities ein, als Entwickler, als Organisator und oft einfach als jemand, der mit anpackt. Fast jedes Projekt auf dieser Seite ist dort entstanden.",
+    "mail": "Mail",
+    "now": {
+      "ggj": "Global Game Jam 2027 in Karlsruhe",
+      "text": "Den {ggj} vorbereiten und an meiner Masterarbeit schreiben.",
+      "title": "Gerade",
+      "updated": "Stand {date}"
+    },
+    "principles": {
+      "0": {
+        "desc": "Ich engagiere mich am liebsten dort, wo Leute gemeinsam etwas auf die Beine stellen. Aus einer Idee am Stammtisch wird bei uns schnell ein Event, eine Website oder ein Projekt, auf das am Ende alle stolz sind.",
+        "title": "Communities zuerst"
+      },
+      "1": {
+        "desc": "Game Jams haben mir beigebracht, klein zu planen und wirklich fertig zu werden. Seitdem probiere ich gern Neues aus und bastle drauflos: mal an Software, mal an Hardware, mal an etwas ganz anderem.",
+        "title": "Wochenendprojekte"
+      },
+      "2": {
+        "desc": "Vom Lötkolben bis zu rund dreißig Diensten auf meinem eigenen Server: Ich will verstehen, wie die Dinge funktionieren, auf die ich mich verlasse, und sie im Zweifel selbst reparieren können.",
+        "title": "Den Stack besitzen"
+      }
+    },
+    "title": "Ehrenamtler, Entwickler, Bastler.",
+    "toolbox": "Werkzeugkiste",
+    "toolbox_all": "Alle Tools nach Gruppe",
+    "toolbox_more": "+ {count} weitere",
+    "tools_lead": "Womit ich programmiere, hoste, Spiele baue und bastle. Was davon gerade auf meinem Server läuft, siehst du auf {link}.",
+    "tools_title": "Tools, die ich wirklich benutze"
+  },
   "articles": {
-    "all_tags": "Alle Themen",
     "back_to_articles": "Zurück zu allen Artikeln",
-    "intro": "Meine gesammelten Gedanken, Projekte und Inspirationen – in chronologischer Reihenfolge.",
+    "intro": "Rückblicke auf meine Geburtstage, die Metagames dahinter und was ich sonst so unterwegs gelernt habe. Das Neueste zuerst.",
     "next": "Nächster Artikel",
     "prev": "Vorheriger Artikel",
     "published_on": "Veröffentlicht am",
     "reading_time": "{minutes} Min. Lesezeit",
-    "return_overview": "Zurück zur Übersicht",
     "search": {
       "label": "Artikel suchen",
       "no_results": "Keine Artikel passen zu deiner Suche.",
       "placeholder": "Artikel suchen …"
     },
-    "tag_not_found": "Es wurde kein Eintrag für diesen Tag gefunden ...",
     "tags": {
-      "count": "{count} Artikel",
-      "count_one": "1 Artikel",
-      "intro": "Alle Artikel nach Thema durchstöbern.",
-      "tagged": "Artikel zum Thema „{tag}“",
-      "title": "Themen"
+      "filter": "Nach Thema filtern"
     },
-    "title": "Kreativ-Blog: Ideen, Erfahrungen und Umsetzungen.",
+    "title": "Aufgeschrieben, damit ich es nicht vergesse.",
     "toc": "Inhalt"
   },
   "banner": {
@@ -86,63 +148,36 @@
       },
       "title": "Kontakt"
     },
-    "experiences": {
-      "andrena": {
-        "content": "Werkstudent"
-      },
-      "cv": "CV herunterladen",
-      "iss": {
-        "content": "Studentische Hilfskraft (HiWi)",
-        "organisation": "Informatik Studiengang Service (ISS)"
-      },
-      "title": "Meine Erfahrungen",
-      "uni": {
-        "content": "Computer Science M.Sc.",
-        "organisation": "Karlsruher Institut für Technologie (KIT)"
-      }
+    "explore": {
+      "about": "Über mich",
+      "about_desc": "Wer ich bin, wofür ich mich engagiere und womit ich am liebsten arbeite.",
+      "about_link": "Mehr über mich",
+      "articles": "Artikel",
+      "articles_count": "{articles} Artikel, {tags} Themen",
+      "articles_desc": "Rückblicke auf Geburtstage als Events, Metagames und Dinge, die ich unterwegs gelernt habe.",
+      "projects": "Projekte",
+      "projects_count": "Alle {count} Projekte",
+      "projects_desc": "Woran ich gerade baue und was schon fertig ist: von Game Jams und O-Phasen über Websites und Bots bis zu selbstgebauter Hardware.",
+      "title": "Entdecken"
     },
     "intro": {
-      "bio": "Es ist meine Mission, positive Stimmung zu verbreiten, wo immer ich auch hingehe! Ich erschaffe ständig neue Möglichkeiten, um den Spaß und die Produktivität in den Gemeinschaften, in denen ich tätig bin, zu steigern.",
-      "jobs": "Web-/Game-/Bot-Entwickler • kreativer Projektleiter • Software-Designer • leidenschaftlicher Programmierer",
+      "bio": "Softwareentwickler aus Karlsruhe. Ich nehme mich selbst nicht allzu ernst, packe gern mit an und baue Dinge einfach, weil es Spaß macht. Am schönsten ist es, wenn am Ende auch andere ihren Spaß daran haben.",
+      "cta_about": "Über mich",
+      "cta_projects": "Was ich baue",
       "my_name": "Ich bin Elias Lorenz Schaut",
-      "traits": {
-        "0": "🔭 Ich liebe es, neue Dinge zu lernen",
-        "1": "🌱 Ich entwickle Apps, um Gemeinschaften zu verbessern",
-        "2": "🔓 Ich liebe es, Open Source zu programmieren",
-        "3": "🤔 Ich bin offen für Zusammenarbeit",
-        "4": "💬 Ich bin voller kreativer Ideen",
-        "5": "😄 Ich mag es, Menschen glücklich zu machen",
-        "6": "⚡ Ich bin voller Energie"
+      "slogans": {
+        "0": "Ich baue Tools für Communities",
+        "1": "Organisiere Game Jams in Karlsruhe",
+        "2": "Hoste mehr selbst, als ich sollte",
+        "3": "Baue Dinge mit Kabeln und Knöpfen",
+        "4": "Open Source seit 2018",
+        "5": "Begrüße Erstis am KIT"
       }
     },
-    "journey": "Mein Lebensweg",
-    "projects": {
-      "title": "Projekte"
-    },
-    "skills": {
-      "title": "Meine Tools"
-    },
-    "work": {
-      "event": {
-        "akk_desc": "Ehrenamtliche wöchentliche Ausschankarbeiten im Kultur-Café.",
-        "eezi_desc": "Tutor & HiWi Arbeiten zur Unterstützung der Studienanfänger.",
-        "fsmi": "FSMI - Fachschaft Mathe & Informatik",
-        "fsmi_desc": "Ehrenamtliche Sprechstunde und Unterstützung bei Events. Verantwortung für das Fachschaftsfrühstück.",
-        "hadiko_ev_desc": "Ehrenamtliche Vereinsarbeiten im Belegungsausschuss, Dachterrassenministerium, Billardministerium und AK Öffentlichkeitsarbeit. Zusätzlich etliche ehrenamtliche Flurarbeiten für Finanzen, Getränkeministerium, Flurputz, Fluressen und Flurturnieren.",
-        "hadiko_vev": "HaDiKo Veranstaltungen e.V. Abteilung K2",
-        "hadiko_vev_desc": "Ehrenamtliche Vereinsarbeiten und Finanzen für unzählige soziale Veranstaltungen.",
-        "kit_gamejam": "KIT GameJam - KIT Hochschulgruppe",
-        "kit_gamejam_desc": "Gründer und Vorstand der ehrenamtlichen Hochschulgruppe zur Förderung der Spieleentwicklungskultur an Karlsruher Hochschulen.",
-        "level42": "Level 42 - FSMI Master O-Phasen-Gruppe",
-        "level42_desc": "Gründung der ehrenamtlichen Gruppe zur Begrüßung & Einführung der Master Studienanfänger ",
-        "lila_pause": "Lila Pause - FSMI O-Phasen-Gruppe",
-        "lila_pause_desc": "Ehrenamtliche Begrüßung & Einführung der Studienanfänger. Zudem wöchentliche Stammtische mit gelegentlichen Specials. 2020-2023 Hauptorganisator.",
-        "mannheim": "Tätigkeiten Mannheim",
-        "mannheim_desc": "Beisitzender des Schülerbeirats des Technoseums Mannheim 2015-2016. Schülerstudium über zwei Semester an der Universität Mannheim 2018. Teilnahme am Blasorchester der Musikschule. Einmalige Teilnahme Jugend musiziert als Klavierbegleitung.",
-        "moll": "Tätigkeiten Moll Gymnasium",
-        "moll_desc": "Teilnahme an diversen Orchestern/Chören jedes Schuljahr, ab 2014 inklusive Mentor-Arbeit. Robotik AG mit Teilnahme FLL. Projektleiter im Rahmen der Projekttage über Musikgeschichte 2015."
-      },
-      "title": "Tätigkeiten"
+    "now": {
+      "featured_project": "Projekt im Fokus",
+      "latest_article": "Neuester Artikel",
+      "title": "Gerade aktuell"
     }
   },
   "imprint": {
@@ -169,6 +204,9 @@
     "error_invalid": "Bitte gib eine gültige E-Mail-Adresse ein und akzeptiere die Datenschutzerklärung.",
     "error_rate": "Zu viele Anfragen. Bitte versuche es in ein paar Minuten erneut.",
     "intro": "Erhalte eine E-Mail, sobald ein neuer Artikel erscheint. Kein Spam, jederzeit abbestellbar.",
+    "lang_de": "Deutsch",
+    "lang_en": "Englisch",
+    "language": "Artikel auf",
     "sending": "Wird gesendet …",
     "submit": "Abonnieren",
     "success": "Fast geschafft! Bitte bestätige dein Abo über die E-Mail, die wir dir gerade geschickt haben.",
@@ -198,17 +236,49 @@
     "title": "Datenschutzerklärung"
   },
   "projects": {
-    "intro": "Über die letzten Jahre habe ich an einigen kleineren oder größeren Projekten gearbeitet.     Auf die hier gelisteten Projekte bin ich allerdings besonders stolz! Wenn dich etwas interessiert,     dann schau dir den Code doch einfach genauer an. Alles ist Open-Source!",
-    "subcontents": {
-      "bdayhero": "Eine hero Seite als Teaser und Einladung für meinen Geburtstag",
-      "discordbots": "(Eingestellt) Eine Sammlung von Discord-Bots für verschiedene Zwecke",
-      "discorddungeon": "(Event) Ein episches Rätzelabenteuer rund um Discord",
-      "karaokelist": "Eine Website zur Verwaltung aller verfügbaren Karaoke-Songs",
-      "snakearena": "(Event) Ein deutscher Java-Code-Wettbewerb für eine Variante des Spiels Snake",
-      "watchvote": "(WIP) Eine Full-Stack-Management-Anwendung zum Vorschlagen und Abstimmen von Filmen für zyklische Filmveranstaltungen",
-      "webbeginnings": "(Eingestellt) Meine ersten Webprojekte",
-      "winvite": "(Eingestellt) Ein vollständiges Stack-Management-Tool zum Erstellen von öffentlich zugänglichen Invites als Website"
+    "archive": {
+      "desc": "WatchVote, Winvite, SnakeArena, legacy.schaut.dev und alles andere, was archiviert, aber noch online ist.",
+      "link": "GitHub",
+      "title": "Ältere Repos"
     },
-    "title": "Meine Projekte zu Stärkung von Gemeinschaften."
+    "articles": "Artikel",
+    "articles_all": "Alle Artikel zum Thema „{tag}“",
+    "articles_count": "{count} Artikel",
+    "articles_one": "1 Artikel",
+    "back": "Alle Projekte",
+    "facts": "Fakten",
+    "filter": {
+      "all": "Alle",
+      "building": "Bauen",
+      "organising": "Organisieren",
+      "tinkering": "Basteln"
+    },
+    "highlights": "Highlights",
+    "intro": "Sechs Bereiche, in denen ich mich seit Jahren austobe: vom Organisieren von Game Jams und O-Phasen über Websites und Bots bis zum Basteln an Hardware. Hinter jeder Kachel steckt die Geschichte dazu, mit Links und Tools.",
+    "no_articles": "Noch keine Artikel.",
+    "period": "Zeitraum",
+    "project": "Projekt",
+    "related": "Verwandt",
+    "role": "Rolle",
+    "status": {
+      "active": "Aktiv",
+      "archived": "Archiviert",
+      "paused": "Pausiert"
+    },
+    "status_label": "Status",
+    "story": "Geschichte",
+    "title": "Was ich so mache.",
+    "tools": "Verwendete & gelernte Tools"
+  },
+  "tools": {
+    "groups": {
+      "everyday": "Alltag",
+      "gamedev": "Game Dev",
+      "hardware": "Hardware",
+      "infra": "Infra & Self-Hosting",
+      "languages": "Sprachen",
+      "web": "Web"
+    },
+    "hosting_live": "Live auf schaut.app"
   }
 }
