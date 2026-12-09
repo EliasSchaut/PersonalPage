@@ -1,4 +1,4 @@
-import { env } from '$env/dynamic/private';
+import { LISTMONK_URL, LISTMONK_LIST_DE, LISTMONK_LIST_EN } from '$app/env/private';
 import type { Locale } from '$lib/i18n';
 
 const WINDOW_MS = 10 * 60 * 1000;
@@ -30,8 +30,8 @@ export async function subscribe({
   ip: string;
 }): Promise<SubscribeResult> {
   if (rateLimited(ip)) return 'rate_limited';
-  const base = env.LISTMONK_URL;
-  const list = locale === 'de' ? env.LISTMONK_LIST_DE : env.LISTMONK_LIST_EN;
+  const base = LISTMONK_URL;
+  const list = locale === 'de' ? LISTMONK_LIST_DE : LISTMONK_LIST_EN;
   if (!base || !list) {
     console.error('newsletter: LISTMONK_URL / LISTMONK_LIST_* not configured');
     return 'error';

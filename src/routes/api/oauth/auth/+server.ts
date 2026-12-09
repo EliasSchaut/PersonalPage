@@ -1,6 +1,6 @@
 import { error, redirect } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { env } from '$env/dynamic/private';
+import { GITHUB_OAUTH_CLIENT_ID, GITHUB_OAUTH_SCOPE } from '$app/env/private';
 
 import { STATE_COOKIE } from '$lib/server/oauth';
 
@@ -10,7 +10,7 @@ import { STATE_COOKIE } from '$lib/server/oauth';
  */
 export const GET: RequestHandler = ({ url, cookies }) => {
   if (url.searchParams.get('provider') !== 'github') error(400, 'Unsupported provider');
-  if (!env.GITHUB_OAUTH_CLIENT_ID) error(500, 'GITHUB_OAUTH_CLIENT_ID is not configured');
+  if (!GITHUB_OAUTH_CLIENT_ID) error(500, 'GITHUB_OAUTH_CLIENT_ID is not configured');
 
   const state = crypto.randomUUID();
   cookies.set(STATE_COOKIE, state, {
@@ -22,10 +22,10 @@ export const GET: RequestHandler = ({ url, cookies }) => {
   });
 
   const params = new URLSearchParams({
-    client_id: env.GITHUB_OAUTH_CLIENT_ID,
+    client_id: GITHUB_OAUTH_CLIENT_ID,
     redirect_uri: `${url.origin}/api/oauth/callback`,
     // The repo is public; `repo` would be needed for a private repository.
-    scope: env.GITHUB_OAUTH_SCOPE ?? 'public_repo',
+    scope: GITHUB_OAUTH_SCOPE ?? 'public_repo',
     state,
   });
   redirect(302, `https://github.com/login/oauth/authorize?${params}`);

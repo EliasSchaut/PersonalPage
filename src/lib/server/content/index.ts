@@ -1,4 +1,4 @@
-import { dev } from '$app/environment';
+import { dev } from '$app/env';
 import { LOCALES, isLocale, type Locale } from '$lib/i18n';
 import { parseDocument, readingMinutes, renderMarkdown } from './markdown';
 import type { Article, ArticleMeta, SearchDoc, TagInfo } from './types';

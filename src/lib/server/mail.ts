@@ -1,5 +1,14 @@
 import nodemailer from 'nodemailer';
-import { env } from '$env/dynamic/private';
+
+import {
+  SMTP_HOST,
+  SMTP_PORT,
+  SMTP_SECURE,
+  SMTP_USER,
+  SMTP_PASSWORD,
+  SMTP_FROM,
+  SMTP_TO,
+} from '$app/env/private';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MAX_MESSAGE = 5000;
@@ -22,18 +31,18 @@ export function escapeHtml(s: string): string {
 }
 
 function transport() {
-  if (!env.SMTP_HOST) throw new Error('SMTP_HOST is not configured');
+  if (!SMTP_HOST) throw new Error('SMTP_HOST is not configured');
   return nodemailer.createTransport({
-    host: env.SMTP_HOST,
-    port: Number(env.SMTP_PORT ?? 587),
-    secure: env.SMTP_SECURE === 'true',
-    auth: env.SMTP_USER ? { user: env.SMTP_USER, pass: env.SMTP_PASSWORD } : undefined,
+    host: SMTP_HOST,
+    port: Number(SMTP_PORT ?? 587),
+    secure: SMTP_SECURE === 'true',
+    auth: SMTP_USER ? { user: SMTP_USER, pass: SMTP_PASSWORD } : undefined,
   });
 }
 
 export async function sendContactMail({ email, message }: { email: string; message: string }) {
-  const from = env.SMTP_FROM ?? 'Elias Schaut <hi@schaut.dev>';
-  const to = env.SMTP_TO ?? 'hi@schaut.dev';
+  const from = SMTP_FROM ?? 'Elias Schaut <hi@schaut.dev>';
+  const to = SMTP_TO ?? 'hi@schaut.dev';
   await transport().sendMail({
     from,
     to,

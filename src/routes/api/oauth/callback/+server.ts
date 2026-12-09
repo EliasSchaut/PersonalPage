@@ -1,14 +1,21 @@
 import type { RequestHandler } from './$types';
-import { env } from '$env/dynamic/private';
+
+import {
+  CMS_ALLOWED_ORIGINS,
+  GITHUB_OAUTH_CLIENT_ID,
+  GITHUB_OAUTH_CLIENT_SECRET,
+} from '$app/env/private';
+
 import { STATE_COOKIE } from '$lib/server/oauth';
 
 const PROVIDER = 'github';
 
 function allowedOrigins(requestOrigin: string): string[] {
-  const configured = (env.CMS_ALLOWED_ORIGINS ?? '')
+  const configured = (CMS_ALLOWED_ORIGINS ?? '')
     .split(',')
     .map((s) => s.trim())
     .filter(Boolean);
+
   return configured.length ? configured : [requestOrigin];
 }
 
@@ -60,7 +67,7 @@ export const GET: RequestHandler = async ({ url, cookies, fetch }) => {
   if (!code || !state || !expected || state !== expected) {
     return page({ error: 'Invalid OAuth state' }, origins);
   }
-  if (!env.GITHUB_OAUTH_CLIENT_ID || !env.GITHUB_OAUTH_CLIENT_SECRET) {
+  if (!GITHUB_OAUTH_CLIENT_ID || !GITHUB_OAUTH_CLIENT_SECRET) {
     return page({ error: 'OAuth is not configured on the server' }, origins);
   }
 
@@ -69,8 +76,8 @@ export const GET: RequestHandler = async ({ url, cookies, fetch }) => {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
-        client_id: env.GITHUB_OAUTH_CLIENT_ID,
-        client_secret: env.GITHUB_OAUTH_CLIENT_SECRET,
+        client_id: GITHUB_OAUTH_CLIENT_ID,
+        client_secret: GITHUB_OAUTH_CLIENT_SECRET,
         code,
         redirect_uri: `${url.origin}/api/oauth/callback`,
       }),
