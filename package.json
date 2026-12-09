@@ -64,7 +64,6 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.70.1",
-    "typewriter-effect": "^2.22.0",
     "unified": "^11.0.5",
     "unist-util-visit": "^5.1.0",
     "unplugin-icons": "^24.0.0",

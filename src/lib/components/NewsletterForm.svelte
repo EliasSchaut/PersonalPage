@@ -11,16 +11,21 @@
     email?: string;
   }
 
-  let { form = null, compact = false }: { form?: NewsletterResult | null; compact?: boolean } =
-    $props();
+  let {
+    form = null,
+    compact = false,
+    class: className = '',
+  }: { form?: NewsletterResult | null; compact?: boolean; class?: string } = $props();
 
   const i18n = getI18n();
+  const LOCALES = ['en', 'de'] as const;
+  let locale = $state<'en' | 'de'>(i18n.locale);
   let sending = $state(false);
   let local = $state<NewsletterResult | null>(null);
   const result = $derived(local ?? form);
 </script>
 
-<section class={['glass rounded-3xl p-6', compact ? '' : 'sm:p-8']}>
+<section class={['glass rounded-3xl p-6', compact ? '' : 'sm:p-8', className]}>
   <div class="flex items-center gap-x-3">
     <span class="icon-tile"><EnvelopeIcon aria-hidden="true" /></span>
     <h2 class="text-xl font-extrabold text-second-900 dark:text-white">
@@ -54,7 +59,27 @@
         };
       }}
     >
-      <input type="hidden" name="locale" value={i18n.locale} />
+      <fieldset class="flex flex-wrap items-center gap-x-3 gap-y-2">
+        <legend class="sr-only">{i18n.t('newsletter.language')}</legend>
+        <span class="text-sm font-bold text-second-600 dark:text-second-300">
+          {i18n.t('newsletter.language')}
+        </span>
+        <div class="segmented" role="radiogroup" aria-label={i18n.t('newsletter.language')}>
+          {#each LOCALES as l (l)}
+            <label class={['segment', locale === l && 'segment-active']}>
+              <input
+                type="radio"
+                name="locale"
+                value={l}
+                bind:group={locale}
+                class="sr-only"
+                disabled={sending}
+              />
+              {i18n.t(`newsletter.lang_${l}`)}
+            </label>
+          {/each}
+        </div>
+      </fieldset>
       <input
         type="text"
         name="website"

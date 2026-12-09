@@ -49,6 +49,7 @@
   --animate-rise: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
   --animate-blink: blink 1s steps(1) infinite;
   --animate-ring: ring 2.4s ease-out infinite;
+  --animate-flow: flow 14s linear infinite;
 
   @keyframes rise {
     from {
@@ -63,6 +64,15 @@
   @keyframes blink {
     50% {
       opacity: 0;
+    }
+  }
+  /* shifts a 200%-wide, half-periodic gradient by one period: seamless, left to right */
+  @keyframes flow {
+    from {
+      background-position: 100% 0;
+    }
+    to {
+      background-position: 0% 0;
     }
   }
   @keyframes ring {
@@ -204,6 +214,7 @@
     *::before,
     *::after {
       animation-duration: 0.001s !important;
+      animation-delay: 0s !important;
       animation-iteration-count: 1 !important;
       transition-duration: 0.001s !important;
     }
@@ -290,18 +301,13 @@
     transform: translate3d(0, -2px, 0);
     border-color: var(--color-prime-400);
   }
-  .tool-tile {
-    transition:
-      transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
-      border-color 0.25s,
-      box-shadow 0.25s;
-  }
-  .tool-tile:hover {
-    transform: translate3d(0, -4px, 0);
+  /* tool chip: monochrome glyph that follows the theme, accent on hover */
+  .tool-chip:hover {
     border-color: var(--color-accent-cyan);
-    box-shadow:
-      inset 0 -4px 0 var(--color-accent-cyan),
-      inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    color: var(--color-prime-700);
+  }
+  .dark .tool-chip:hover {
+    color: var(--color-prime-200);
   }
   .pill-active {
     background: linear-gradient(90deg, var(--grad-a), var(--grad-b));
@@ -310,6 +316,30 @@
   }
   .pill-icon {
     @apply h-11 w-11 justify-center px-0;
+  }
+
+  /* segmented control (radio group) */
+  .segmented {
+    @apply inline-flex gap-1 rounded-full p-1;
+    background: var(--surface-2);
+    border: 1px solid var(--line-soft);
+  }
+  .segment {
+    @apply inline-flex min-h-8 cursor-pointer items-center rounded-full px-3 text-sm font-bold text-second-700 transition dark:text-second-200;
+  }
+  .segment:hover {
+    @apply text-prime-600 dark:text-prime-300;
+  }
+  .segment:has(:focus-visible) {
+    outline: 2px solid var(--color-prime-500);
+    outline-offset: 1px;
+  }
+  .segment-active {
+    background: linear-gradient(90deg, var(--grad-a), var(--grad-b));
+    color: #fff;
+  }
+  .segment-active:hover {
+    color: #fff;
   }
 
   /* buttons */
@@ -367,6 +397,26 @@
     background-clip: text;
     color: transparent;
   }
+  /* same colours, slowly flowing left to right (nav name) */
+  .text-grad-flow {
+    background-image: linear-gradient(
+      90deg,
+      var(--grad-a),
+      var(--grad-b),
+      var(--grad-c),
+      var(--grad-a),
+      var(--grad-b),
+      var(--grad-c),
+      var(--grad-a)
+    );
+    background-size: 200% 100%;
+    animation: var(--animate-flow);
+  }
+
+  /* small uppercase label above a card or section */
+  .eyebrow {
+    @apply text-xs font-extrabold tracking-[0.12em] text-second-600 uppercase dark:text-second-300;
+  }
 
   /* small gradient tile that carries a section icon */
   .icon-tile {
@@ -386,6 +436,12 @@
   a.badge:hover {
     border-color: var(--color-prime-400);
     background: var(--surface-2);
+  }
+  /* selected filter: coloured ring only, so the layout does not shift */
+  .badge.badge-active {
+    @apply text-prime-700 dark:text-prime-200;
+    border-color: var(--color-prime-500);
+    box-shadow: 0 0 0 1px var(--color-prime-500);
   }
 
   /* staggered entrance */
