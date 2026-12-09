@@ -1,9 +1,10 @@
 import type { RequestHandler } from './$types';
-import { getArticleMetas, getTags } from '$lib/server/content';
+import { getArticleMetas } from '$lib/server/content';
+import { getProjectMetas } from '$lib/server/content/projects';
 import { site } from '$lib/data/socials';
 import { LOCALES, localePath } from '$lib/i18n';
 
-const STATIC_PATHS = ['/', '/about', '/projects', '/articles', '/articles/tags', '/newsletter'];
+const STATIC_PATHS = ['/', '/about', '/projects', '/articles', '/newsletter'];
 
 function urlBlock(path: string, lastmod?: string): string {
   const alternates = LOCALES.map(
@@ -25,7 +26,7 @@ export const GET: RequestHandler = () => {
   // Articles exist in both locales with the same slug; use the English list as the source of truth.
   for (const a of getArticleMetas('en', { includeDrafts: false }))
     blocks.push(urlBlock(a.path, a.date));
-  for (const t of getTags('en')) blocks.push(urlBlock(`/articles/tags/${t.slug}`));
+  for (const p of getProjectMetas('en')) blocks.push(urlBlock(p.path));
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

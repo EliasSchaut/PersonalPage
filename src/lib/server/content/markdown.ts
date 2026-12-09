@@ -85,7 +85,12 @@ export function readingMinutes(words: number): number {
 }
 
 /** Split a markdown document into validated frontmatter and body. */
-export function parseDocument(source: string): { meta: Frontmatter; body: string } {
+export function parseDocument(source: string): { meta: Frontmatter; body: string };
+export function parseDocument<S extends z.ZodType>(
+  source: string,
+  schema: S,
+): { meta: z.output<S>; body: string };
+export function parseDocument(source: string, schema: z.ZodType = frontmatterSchema) {
   const { data, content } = matter(source);
-  return { meta: frontmatterSchema.parse(data), body: content };
+  return { meta: schema.parse(data), body: content };
 }

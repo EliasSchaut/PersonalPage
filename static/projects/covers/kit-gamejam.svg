@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="KIT GameJam">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b5bff"/>
+      <stop offset="1" stop-color="#12b8de"/>
+    </linearGradient>
+    <radialGradient id="r" cx="0.85" cy="0.15" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <rect width="1200" height="675" fill="url(#r)"/>
+  <text x="64" y="600" font-family="Outfit, Nunito, ui-sans-serif, system-ui, sans-serif" font-size="88" font-weight="800" fill="#ffffff" fill-opacity="0.92">KIT GameJam</text>
+</svg>

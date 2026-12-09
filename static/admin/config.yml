@@ -76,3 +76,96 @@ collections:
         i18n: duplicate
         field: { name: tag, label: Tag, widget: string }
       - { name: body, label: Body, widget: markdown, i18n: true }
+
+  - name: projects
+    label: Projects
+    label_singular: Project
+    folder: content/projects
+    create: true
+    i18n: true
+    format: yaml-frontmatter
+    extension: md
+    slug: '{{slug}}'
+    identifier_field: title
+    summary: '{{order}} — {{title}}'
+    sortable_fields: [order, title, from]
+    preview_path: projects/{{slug}}
+    media_folder: static/projects
+    public_folder: /projects
+    fields:
+      - { name: title, label: Title, widget: string, i18n: true }
+      - { name: summary, label: Summary, widget: text, i18n: true }
+      - name: cover
+        label: Cover image
+        widget: image
+        required: false
+        i18n: duplicate
+        media_folder: static/projects/covers
+        public_folder: /projects/covers
+      - { name: role, label: Role, widget: string, required: false, i18n: true }
+      - { name: from, label: From (year), widget: string, i18n: duplicate }
+      - { name: to, label: To (year), widget: string, required: false, i18n: duplicate }
+      - name: status
+        label: Status
+        widget: select
+        options: [active, paused, archived]
+        default: active
+        i18n: duplicate
+      - name: kind
+        label: Kind
+        widget: select
+        options: [building, organising, tinkering]
+        i18n: duplicate
+      - name: size
+        label: Tile size (projects overview)
+        widget: select
+        options: [lg, md, sm]
+        default: sm
+        i18n: duplicate
+      - { name: featured, label: Featured on home, widget: boolean, default: false, i18n: duplicate }
+      - { name: order, label: Order, widget: number, value_type: int, default: 100, i18n: duplicate }
+      - name: tools
+        label: Tools (ids from src/lib/data/tools.ts)
+        widget: list
+        i18n: duplicate
+        field: { name: tool, label: Tool id, widget: string }
+      - name: links
+        label: Links
+        widget: list
+        i18n: true
+        fields:
+          - { name: label, label: Label, widget: string }
+          - { name: href, label: URL, widget: string }
+      - name: highlights
+        label: Highlights
+        widget: list
+        i18n: true
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: subtitle, label: Subtitle, widget: string, required: false }
+          - { name: href, label: URL, widget: string, required: false }
+          - name: image
+            label: Image
+            widget: image
+            required: false
+            media_folder: static/projects
+            public_folder: /projects
+      - name: articles
+        label: Linked articles (slugs)
+        widget: list
+        i18n: duplicate
+        required: false
+        field: { name: slug, label: Slug, widget: string }
+      - name: articleTags
+        label: Linked article tags
+        widget: list
+        i18n: duplicate
+        required: false
+        field: { name: tag, label: Tag, widget: string }
+      - name: related
+        label: Related projects (slugs)
+        widget: list
+        i18n: duplicate
+        required: false
+        field: { name: slug, label: Slug, widget: string }
+      - { name: body, label: Story, widget: markdown, i18n: true }
