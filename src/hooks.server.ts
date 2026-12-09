@@ -1,4 +1,5 @@
-import { redirect, type Handle } from '@sveltejs/kit';
+import { redirect } from '@sveltejs/kit';
+import type { Handle } from '@sveltejs/kit/hooks';
 import { BCP47, LOCALE_COOKIE, localeFromPath, normalizeLocale } from '$lib/i18n';
 import { parseTheme, THEME_COOKIE } from '$lib/theme.svelte';
 
