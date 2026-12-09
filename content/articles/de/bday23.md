@@ -1,6 +1,6 @@
 ---
 title: Bday 23
-cover: /articles/covers/Bday23.png
+cover: /articles/covers/Bday23.jpg
 date: 2023-06-04
 description: Über meinen 23. Geburtstag
 published: true

@@ -1,6 +1,6 @@
 ---
 title: Bday 21
-cover: /articles/covers/Bday21.png
+cover: /articles/covers/Bday21.jpg
 date: 2021-06-04
 description: Über meinen 21. Geburtstag
 published: true

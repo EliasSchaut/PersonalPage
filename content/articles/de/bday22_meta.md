@@ -1,6 +1,6 @@
 ---
 title: Bday Metagame 22
-cover: /articles/covers/Metagame2022.png
+cover: /articles/covers/Metagame2022.jpg
 date: 2022-06-04
 description: Über das Metagame am 22. Geburtstag
 published: true

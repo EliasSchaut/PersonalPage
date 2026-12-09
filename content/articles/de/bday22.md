@@ -1,6 +1,6 @@
 ---
 title: Bday 22
-cover: /articles/covers/Bday22.png
+cover: /articles/covers/Bday22.jpg
 date: 2022-06-04
 description: Über meinen 22. Geburtstag
 published: true

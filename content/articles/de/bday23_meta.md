@@ -1,6 +1,6 @@
 ---
 title: Bday Metagame 23
-cover: /articles/covers/Metagame2023.png
+cover: /articles/covers/Metagame2023.jpg
 date: 2023-06-04
 description: Über das Metagame am 23. Geburtstag
 published: true
