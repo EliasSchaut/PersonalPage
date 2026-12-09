@@ -49,9 +49,9 @@
             onclick={() => copy(option.copy!)}
             aria-label={i18n.t('donate.copy')}
           >
-            <span class="h-6 w-6 shrink-0 [&>svg]:h-6 [&>svg]:w-6"
-              ><BankIcon aria-hidden="true" /></span
-            >
+            <span class="h-6 w-6 shrink-0 [&>svg]:h-6 [&>svg]:w-6">
+              <BankIcon aria-hidden="true" />
+            </span>
             <span class="flex min-w-0 flex-1 flex-col">
               <span class="font-bold text-second-900 dark:text-white">{option.content}</span>
               <span class="text-[15px] text-second-600 dark:text-second-300">

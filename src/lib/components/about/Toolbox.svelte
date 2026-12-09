@@ -19,9 +19,9 @@
     {/each}
     {#if rest > 0}
       <li>
-        <span class="badge min-h-7 text-[12.5px]"
-          >{i18n.t('about.toolbox_more', { count: rest })}</span
-        >
+        <span class="badge min-h-7 text-[12.5px]">
+          {i18n.t('about.toolbox_more', { count: rest })}
+        </span>
       </li>
     {/if}
   </ul>

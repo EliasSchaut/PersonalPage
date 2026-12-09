@@ -30,9 +30,9 @@
       <p>
         <b>{i18n.t('imprint.contact')}:</b><br />
         {i18n.t('imprint.email')}:
-        <a href="mailto:{site.imprintEmail}" class="text-prime-600 dark:text-prime-300"
-          >{site.imprintEmail}</a
-        >
+        <a href="mailto:{site.imprintEmail}" class="text-prime-600 dark:text-prime-300">
+          {site.imprintEmail}
+        </a>
       </p>
     </div>
   </Card>

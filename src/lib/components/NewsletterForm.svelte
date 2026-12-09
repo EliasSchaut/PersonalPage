@@ -112,8 +112,9 @@
           <a
             href={i18n.path('/legal#privacy')}
             class="font-semibold text-prime-600 dark:text-prime-300"
-            >{i18n.t('home.contact.form.privacy_policy')}</a
-          >.
+          >
+            {i18n.t('home.contact.form.privacy_policy')}
+          </a>.
         </span>
       </label>
       {#if result?.error}

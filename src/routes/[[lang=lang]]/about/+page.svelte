@@ -95,8 +95,9 @@
               target="_blank"
               rel="noopener noreferrer"
               class="font-semibold text-prime-600 underline-offset-4 hover:underline dark:text-prime-300"
-              >{i18n.t('about.now.ggj')}</a
-            >{nowParts[1]}
+            >
+              {i18n.t('about.now.ggj')}
+            </a>{nowParts[1]}
           </p>
           <p class="mt-2 text-sm text-second-600 dark:text-second-300">
             {i18n.t('about.now.updated', { date: i18n.formatDate(NOW_UPDATED) })}
@@ -142,8 +143,9 @@
         target="_blank"
         rel="noopener noreferrer"
         class="font-semibold text-prime-600 underline-offset-4 hover:underline dark:text-prime-300"
-        >schaut.app</a
-      >{toolsParts[1]}
+      >
+        schaut.app
+      </a>{toolsParts[1]}
     </p>
     <ToolGroups />
   </section>
