@@ -1,4 +1,4 @@
-import { error, json } from '@sveltejs/kit';
+import { error } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { sendContactMail, validateContact } from '#lib/server/mail.ts';
 
@@ -19,5 +19,5 @@ export const POST: RequestHandler = async ({ request }) => {
     console.error('contact mail failed', err);
     error(500, 'Mail could not be sent');
   }
-  return json({ ok: true });
+  return Response.json({ ok: true });
 };

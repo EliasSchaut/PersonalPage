@@ -24,7 +24,7 @@
       aria-label={i18n.t(`common.lang.${locale}`)}
       onclick={() => remember(locale)}
       data-sveltekit-reload
-      data-sveltekit-preload-data="off"
+      data-sveltekit-preload-data="false"
       class={[
         'transition',
         i18n.locale === locale
