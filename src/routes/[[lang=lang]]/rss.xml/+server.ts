@@ -1,8 +1,8 @@
 import type { RequestHandler } from './$types';
-import { getArticles } from '$lib/server/content';
-import { site } from '$lib/data/socials';
-import { BCP47, localePath } from '$lib/i18n';
-import { translate } from '$lib/i18n/messages';
+import { getArticles } from '#lib/server/content/index.ts';
+import { site } from '#lib/data/socials.ts';
+import { BCP47, localePath } from '#lib/i18n/index.ts';
+import { translate } from '#lib/i18n/messages.ts';
 
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

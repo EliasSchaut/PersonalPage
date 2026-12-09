@@ -1,8 +1,8 @@
 <script lang="ts">
   import Badge from '../Badge.svelte';
   import ToolChips from '../tools/ToolChips.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import type { ProjectMeta } from '$lib/server/content/types';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import type { ProjectMeta } from '#lib/server/content/types.ts';
 
   let { project, articleCount = 0 }: { project: ProjectMeta; articleCount?: number } = $props();
   const i18n = getI18n();

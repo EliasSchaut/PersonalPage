@@ -1,8 +1,8 @@
 import type { RequestHandler } from './$types';
-import { getArticleMetas } from '$lib/server/content';
-import { getProjectMetas } from '$lib/server/content/projects';
-import { site } from '$lib/data/socials';
-import { LOCALES, localePath } from '$lib/i18n';
+import { getArticleMetas } from '#lib/server/content/index.ts';
+import { getProjectMetas } from '#lib/server/content/projects.ts';
+import { site } from '#lib/data/socials.ts';
+import { LOCALES, localePath } from '#lib/i18n/index.ts';
 
 const STATIC_PATHS = ['/', '/about', '/projects', '/articles', '/newsletter'];
 

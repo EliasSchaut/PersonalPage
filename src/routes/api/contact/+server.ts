@@ -1,6 +1,6 @@
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { sendContactMail, validateContact } from '$lib/server/mail';
+import { sendContactMail, validateContact } from '#lib/server/mail.ts';
 
 /** JSON variant of the contact form action (kept for compatibility with the old URL). */
 export const POST: RequestHandler = async ({ request }) => {

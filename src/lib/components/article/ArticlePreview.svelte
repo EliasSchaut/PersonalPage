@@ -1,8 +1,8 @@
 <script lang="ts">
   import Badge from '../Badge.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import type { ArticleMeta } from '$lib/server/content/types';
-  import { tagHref, tagSlug } from '$lib/tags';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import type { ArticleMeta } from '#lib/server/content/types.ts';
+  import { tagHref, tagSlug } from '#lib/tags.ts';
 
   let { article }: { article: ArticleMeta } = $props();
   const i18n = getI18n();

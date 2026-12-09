@@ -1,5 +1,5 @@
 import { LISTMONK_URL, LISTMONK_LIST_DE, LISTMONK_LIST_EN } from '$app/env/private';
-import type { Locale } from '$lib/i18n';
+import type { Locale } from '#lib/i18n/index.ts';
 
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 5;

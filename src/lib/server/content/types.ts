@@ -1,4 +1,4 @@
-import type { Locale } from '$lib/i18n';
+import type { Locale } from '#lib/i18n/index.ts';
 
 export interface TocEntry {
   id: string;
@@ -73,7 +73,7 @@ export interface ProjectMeta {
   size: ProjectSize;
   featured: boolean;
   order: number;
-  /** Tool ids from `$lib/data/tools`. */
+  /** Tool ids from `#lib/data/tools.ts`. */
   tools: string[];
   links: ProjectLink[];
   highlights: ProjectHighlight[];

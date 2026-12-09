@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { ArticleMeta } from '$lib/server/content/types';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import type { ArticleMeta } from '#lib/server/content/types.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import ArrowLeftIcon from '~icons/heroicons/arrow-left';
   import ArrowRightIcon from '~icons/heroicons/arrow-right';
 

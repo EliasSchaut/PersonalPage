@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { socials } from '$lib/data/socials';
+  import { socials } from '#lib/data/socials.ts';
   import EnvelopeIcon from '~icons/heroicons/envelope-solid';
   import GitHubIcon from '~icons/simple-icons/github';
   import ItchIoIcon from '~icons/simple-icons/itchdotio';

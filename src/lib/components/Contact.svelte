@@ -1,6 +1,6 @@
 <script lang="ts">
   import { enhance } from '$app/forms';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import CheckCircleIcon from '~icons/heroicons/check-circle';
   import ExclamationCircleIcon from '~icons/heroicons/exclamation-circle';
 

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Tool } from '$lib/data/tools';
+  import type { Tool } from '#lib/data/tools.ts';
   import { toolIcons } from './icons';
 
   let { tool, size = 'md' }: { tool: Tool; size?: 'sm' | 'md' } = $props();

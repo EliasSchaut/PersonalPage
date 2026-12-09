@@ -2,11 +2,11 @@
   import '../app.css';
   import { onMount, untrack } from 'svelte';
   import { page } from '$app/state';
-  import Nav from '$lib/components/layout/Nav.svelte';
-  import Footer from '$lib/components/layout/Footer.svelte';
-  import { createI18n, setI18n } from '$lib/i18n/context.svelte';
-  import { Theme, setTheme } from '$lib/theme.svelte';
-  import { stripLocale } from '$lib/i18n';
+  import Nav from '#lib/components/layout/Nav.svelte';
+  import Footer from '#lib/components/layout/Footer.svelte';
+  import { createI18n, setI18n } from '#lib/i18n/context.svelte.ts';
+  import { Theme, setTheme } from '#lib/theme.svelte.ts';
+  import { stripLocale } from '#lib/i18n/index.ts';
 
   let { data, children } = $props();
 

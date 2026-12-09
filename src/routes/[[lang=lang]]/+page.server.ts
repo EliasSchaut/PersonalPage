@@ -1,8 +1,8 @@
 import { fail } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
-import { sendContactMail, validateContact } from '$lib/server/mail';
-import { getArticleMetas, getTags } from '$lib/server/content';
-import { getFeaturedProject, getProjectMetas } from '$lib/server/content/projects';
+import { sendContactMail, validateContact } from '#lib/server/mail.ts';
+import { getArticleMetas, getTags } from '#lib/server/content/index.ts';
+import { getFeaturedProject, getProjectMetas } from '#lib/server/content/projects.ts';
 
 export const load: PageServerLoad = ({ locals }) => {
   const articles = getArticleMetas(locals.locale);

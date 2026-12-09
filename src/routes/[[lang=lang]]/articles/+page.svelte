@@ -1,12 +1,12 @@
 <script lang="ts">
-  import SeoHead from '$lib/components/SeoHead.svelte';
-  import Header from '$lib/components/layout/Header.svelte';
-  import ArticlePreview from '$lib/components/article/ArticlePreview.svelte';
-  import Search from '$lib/components/article/Search.svelte';
+  import SeoHead from '#lib/components/SeoHead.svelte';
+  import Header from '#lib/components/layout/Header.svelte';
+  import ArticlePreview from '#lib/components/article/ArticlePreview.svelte';
+  import Search from '#lib/components/article/Search.svelte';
   import { page } from '$app/state';
-  import NewsletterForm from '$lib/components/NewsletterForm.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import { tagHref, tagSlug } from '$lib/tags';
+  import NewsletterForm from '#lib/components/NewsletterForm.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import { tagHref, tagSlug } from '#lib/tags.ts';
 
   let { data } = $props();
   const i18n = getI18n();

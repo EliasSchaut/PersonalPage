@@ -2,7 +2,7 @@ import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { getFeaturedProject, getProject, getProjectArticles, getProjects } from './projects';
 import { getArticles } from './index';
-import { toolById } from '$lib/data/tools';
+import { toolById } from '#lib/data/tools.ts';
 
 const all = [...getProjects('en'), ...getProjects('de')];
 

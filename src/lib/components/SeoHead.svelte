@@ -1,8 +1,8 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { LOCALES, OG_LOCALE, localePath, stripLocale } from '$lib/i18n';
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import { site } from '$lib/data/socials';
+  import { LOCALES, OG_LOCALE, localePath, stripLocale } from '#lib/i18n/index.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import { site } from '#lib/data/socials.ts';
 
   let {
     title,

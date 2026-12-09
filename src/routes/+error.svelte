@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import SeoHead from '$lib/components/SeoHead.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import SeoHead from '#lib/components/SeoHead.svelte';
 
   const i18n = getI18n();
   const key = $derived(page.status === 404 ? '404' : '500');

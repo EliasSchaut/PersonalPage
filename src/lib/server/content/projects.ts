@@ -1,8 +1,8 @@
 import { z } from 'zod';
-import { LOCALES, isLocale, type Locale } from '$lib/i18n';
+import { LOCALES, isLocale, type Locale } from '#lib/i18n/index.ts';
 import { parseDocument, renderMarkdown } from './markdown';
 import { getArticleMetas, getArticlesByTag } from './index';
-import { tagSlug } from '$lib/tags';
+import { tagSlug } from '#lib/tags.ts';
 import type { ArticleMeta, Project, ProjectMeta } from './types';
 
 const year = z.union([z.string(), z.number()]).transform((v) => String(v));

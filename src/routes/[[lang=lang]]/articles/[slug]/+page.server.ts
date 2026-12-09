@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
-import { getAdjacent, getArticle } from '$lib/server/content';
+import { getAdjacent, getArticle } from '#lib/server/content/index.ts';
 
 export const load: PageServerLoad = ({ locals, params }) => {
   const article = getArticle(locals.locale, params.slug);

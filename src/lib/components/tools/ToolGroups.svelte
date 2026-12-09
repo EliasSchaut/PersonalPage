@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { TOOL_GROUPS, toolsByGroup } from '$lib/data/tools';
-  import { site } from '$lib/data/socials';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import { TOOL_GROUPS, toolsByGroup } from '#lib/data/tools.ts';
+  import { site } from '#lib/data/socials.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import ArrowTopRightOnSquareIcon from '~icons/heroicons/arrow-top-right-on-square';
   import ToolChip from './ToolChip.svelte';
 

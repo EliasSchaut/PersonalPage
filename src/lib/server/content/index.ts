@@ -1,8 +1,8 @@
 import { dev } from '$app/env';
-import { LOCALES, isLocale, type Locale } from '$lib/i18n';
+import { LOCALES, isLocale, type Locale } from '#lib/i18n/index.ts';
 import { parseDocument, readingMinutes, renderMarkdown } from './markdown';
 import type { Article, ArticleMeta, SearchDoc, TagInfo } from './types';
-import { tagSlug } from '$lib/tags';
+import { tagSlug } from '#lib/tags.ts';
 
 // Content is baked in at build time: a Sveltia commit needs a rebuild to show up.
 const articleFiles = import.meta.glob('/content/articles/*/*.md', {

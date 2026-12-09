@@ -6,7 +6,7 @@ import {
   GITHUB_OAUTH_CLIENT_SECRET,
 } from '$app/env/private';
 
-import { STATE_COOKIE } from '$lib/server/oauth';
+import { STATE_COOKIE } from '#lib/server/oauth.ts';
 
 const PROVIDER = 'github';
 

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { tools } from '$lib/data/tools';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import { tools } from '#lib/data/tools.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import ToolChip from '../tools/ToolChip.svelte';
   import ArrowDownIcon from '~icons/heroicons/arrow-down';
 

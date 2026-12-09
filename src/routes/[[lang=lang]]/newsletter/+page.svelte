@@ -1,7 +1,7 @@
 <script lang="ts">
-  import SeoHead from '$lib/components/SeoHead.svelte';
-  import NewsletterForm from '$lib/components/NewsletterForm.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import SeoHead from '#lib/components/SeoHead.svelte';
+  import NewsletterForm from '#lib/components/NewsletterForm.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
 
   let { form } = $props();
   const i18n = getI18n();

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { stripLocale } from '$lib/i18n';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import { stripLocale } from '#lib/i18n/index.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import Modal from '../Modal.svelte';
   import Bars2Icon from '~icons/heroicons/bars-2';
   import XMarkIcon from '~icons/heroicons/x-mark';

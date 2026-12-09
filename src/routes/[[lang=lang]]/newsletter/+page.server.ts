@@ -1,7 +1,7 @@
 import { fail } from '@sveltejs/kit';
 import type { Actions } from './$types';
-import { subscribe } from '$lib/server/newsletter';
-import { normalizeLocale } from '$lib/i18n';
+import { subscribe } from '#lib/server/newsletter.ts';
+import { normalizeLocale } from '#lib/i18n/index.ts';
 
 export const actions: Actions = {
   default: async ({ request, locals, getClientAddress }) => {

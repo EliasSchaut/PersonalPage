@@ -1,5 +1,5 @@
 import type { PageServerLoad } from './$types';
-import { getProjectArticles, getProjectMetas } from '$lib/server/content/projects';
+import { getProjectArticles, getProjectMetas } from '#lib/server/content/projects.ts';
 
 export const load: PageServerLoad = ({ locals }) => ({
   projects: getProjectMetas(locals.locale).map((p) => ({
