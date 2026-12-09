@@ -29,9 +29,9 @@
     <p class="text-[15px] text-second-600 dark:text-second-300">
       Karlsruhe
       {#each places as place (place.href)}
-        · <a href={place.href} target="_blank" rel="noopener noreferrer" class={linkClass}
-          >{place.name}</a
-        >
+        · <a href={place.href} target="_blank" rel="noopener noreferrer" class={linkClass}>
+          {place.name}
+        </a>
       {/each}
     </p>
   </div>
@@ -47,14 +47,21 @@
               href={group.href}
               target="_blank"
               rel="noopener noreferrer"
-              class={linkClass}>{group.name}</a
+              class={linkClass}
             >
+              {group.name}
+            </a>
           {/each}
         {:else if fact === 'hosting'}
           {@const [before, after] = i18n.t('about.facts.hosting_value').split('{link}')}
-          {before}<a href={site.hosting} target="_blank" rel="noopener noreferrer" class={linkClass}
-            >schaut.app</a
-          >{after}
+          {before}<a
+            href={site.hosting}
+            target="_blank"
+            rel="noopener noreferrer"
+            class={linkClass}
+          >
+            schaut.app
+          </a>{after}
         {:else}
           {i18n.t(`about.facts.${fact}_value`)}
         {/if}
