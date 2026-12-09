@@ -1,4 +1,8 @@
+import { redirect } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
-import { getTags } from '$lib/server/content';
+import { localePath } from '$lib/i18n';
 
-export const load: PageServerLoad = ({ locals }) => ({ tags: getTags(locals.locale) });
+// Tags are filters on the article list now; keep old links working.
+export const load: PageServerLoad = ({ locals }) => {
+  redirect(308, localePath(locals.locale, '/articles'));
+};
