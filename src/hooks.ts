@@ -1,4 +1,4 @@
-import type { Reroute } from '@sveltejs/kit';
+import type { Reroute } from '@sveltejs/kit/hooks';
 
 /** `/donate` (and `/de/donate`) render the home page with the donate modal open. */
 export const reroute: Reroute = ({ url }) => {
