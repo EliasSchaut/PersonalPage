@@ -34,14 +34,13 @@
     <div class="flex flex-wrap gap-2" role="group" aria-label={i18n.t('articles.tags.filter')}>
       {#each data.tags as tag (tag.slug)}
         {@const active = activeTag === tag.slug}
-        <!-- clicking the active tag clears the filter; replaceState + noscroll keep the page still -->
+        <!-- clicking the active tag clears the filter; replacestate + reset=false keep the page still -->
         <a
           class={['badge', active && 'badge-active']}
           href={i18n.path(active ? '/articles' : tagHref(tag.slug))}
           aria-current={active ? 'true' : undefined}
           data-sveltekit-replacestate
-          data-sveltekit-noscroll
-          data-sveltekit-keepfocus
+          data-sveltekit-reset="false"
         >
           {tag.tag} ({tag.count})
         </a>

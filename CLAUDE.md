@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Personal website schaut.dev — SvelteKit (Svelte 5, runes), Tailwind 4, adapter-node, pnpm.
+Personal website schaut.dev — SvelteKit 3 (Svelte 5, runes), Tailwind 4, adapter-node, pnpm.
 
 ## Commands
 
@@ -22,7 +22,8 @@ Personal website schaut.dev — SvelteKit (Svelte 5, runes), Tailwind 4, adapter
 - `content/articles/<en|de>/<slug>.md` — same slugs in both locales. Frontmatter: `title, description, cover (/articles/covers/x.jpg), date (YYYY-MM-DD), published, tags`.
 - `content/projects/<en|de>/<slug>.md` — six activity blocks, one page each (`/projects/<slug>`). Frontmatter: `title, summary, cover (/projects/covers/x.svg), role, from, to, status, kind (building|organising|tinkering), size (lg|md|sm, bento tile), featured (exactly one), order, tools (ids), links, highlights, articles (slugs), articleTags, related`. Body is the story.
 - `static/admin/` — Sveltia CMS (`config.yml`, collections `articles` + `projects`); OAuth endpoints in `src/routes/api/oauth/`.
-- Env via `$env/dynamic/private` only (see `.env.example`); never `$env/static`.
+- Env vars are declared once in `src/env.ts` (`defineEnvVars`, read at startup, never `static`) and imported from `$app/env/private` (see `.env.example`). `$env/*` is deprecated.
+- Imports from `src/lib` use the `#lib/…` subpath import with the file extension (`#lib/i18n/index.ts`, `#lib/components/Card.svelte`); `$lib` no longer exists. Route param matchers live in `src/params.ts`.
 
 ## Conventions
 
