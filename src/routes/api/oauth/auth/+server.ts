@@ -2,7 +2,7 @@ import { error, redirect } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { GITHUB_OAUTH_CLIENT_ID, GITHUB_OAUTH_SCOPE } from '$app/env/private';
 
-import { STATE_COOKIE } from '$lib/server/oauth';
+import { STATE_COOKIE } from '#lib/server/oauth.ts';
 
 /**
  * Step 1 of the Sveltia CMS GitHub OAuth flow: redirect the popup to GitHub.

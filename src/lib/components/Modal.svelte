@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
 
   let {
     open = $bindable(false),

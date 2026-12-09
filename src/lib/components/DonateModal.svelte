@@ -1,7 +1,7 @@
 <script lang="ts">
   import Modal from './Modal.svelte';
-  import { donateOptions } from '$lib/data/donate';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import { donateOptions } from '#lib/data/donate.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import GiftIcon from '~icons/heroicons/gift';
   import BankIcon from '~icons/heroicons/building-library';
   import CheckIcon from '~icons/heroicons/check';

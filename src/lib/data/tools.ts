@@ -13,7 +13,7 @@ export interface Tool {
   id: string;
   name: string;
   href: string;
-  /** Simple Icons name (see `$lib/components/tools/icons`); tools without one get a monogram. */
+  /** Simple Icons name (see `#lib/components/tools/icons.ts`); tools without one get a monogram. */
   icon?: string;
   group: ToolGroup;
 }

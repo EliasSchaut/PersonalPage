@@ -1,13 +1,13 @@
 <script lang="ts">
-  import SeoHead from '$lib/components/SeoHead.svelte';
-  import Card from '$lib/components/Card.svelte';
-  import Timeline from '$lib/components/Timeline.svelte';
-  import ProfileCard from '$lib/components/about/ProfileCard.svelte';
-  import Toolbox from '$lib/components/about/Toolbox.svelte';
-  import ToolGroups from '$lib/components/tools/ToolGroups.svelte';
-  import { journey, type JourneyKind } from '$lib/data/journey';
-  import { site } from '$lib/data/socials';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import SeoHead from '#lib/components/SeoHead.svelte';
+  import Card from '#lib/components/Card.svelte';
+  import Timeline from '#lib/components/Timeline.svelte';
+  import ProfileCard from '#lib/components/about/ProfileCard.svelte';
+  import Toolbox from '#lib/components/about/Toolbox.svelte';
+  import ToolGroups from '#lib/components/tools/ToolGroups.svelte';
+  import { journey, type JourneyKind } from '#lib/data/journey.ts';
+  import { site } from '#lib/data/socials.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import MapIcon from '~icons/heroicons/map';
   import ClockIcon from '~icons/heroicons/clock';
   import WrenchScrewdriverIcon from '~icons/heroicons/wrench-screwdriver';

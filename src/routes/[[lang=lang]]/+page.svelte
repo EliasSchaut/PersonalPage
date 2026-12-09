@@ -1,15 +1,15 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import SeoHead from '$lib/components/SeoHead.svelte';
-  import Avatar from '$lib/components/Avatar.svelte';
-  import Typewriter from '$lib/components/Typewriter.svelte';
-  import Socials from '$lib/components/social/Socials.svelte';
-  import Card from '$lib/components/Card.svelte';
-  import Contact from '$lib/components/Contact.svelte';
-  import DonateModal from '$lib/components/DonateModal.svelte';
-  import NewsletterForm from '$lib/components/NewsletterForm.svelte';
-  import HighlightCard from '$lib/components/HighlightCard.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import SeoHead from '#lib/components/SeoHead.svelte';
+  import Avatar from '#lib/components/Avatar.svelte';
+  import Typewriter from '#lib/components/Typewriter.svelte';
+  import Socials from '#lib/components/social/Socials.svelte';
+  import Card from '#lib/components/Card.svelte';
+  import Contact from '#lib/components/Contact.svelte';
+  import DonateModal from '#lib/components/DonateModal.svelte';
+  import NewsletterForm from '#lib/components/NewsletterForm.svelte';
+  import HighlightCard from '#lib/components/HighlightCard.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import ChatBubbleLeftIcon from '~icons/heroicons/chat-bubble-left';
   import SparklesIcon from '~icons/heroicons/sparkles';
   import ArrowTopRightOnSquareIcon from '~icons/heroicons/arrow-top-right-on-square';

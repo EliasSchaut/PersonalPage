@@ -3,7 +3,7 @@
   import NavMenu from './NavMenu.svelte';
   import LangToggle from '../settings/LangToggle.svelte';
   import ThemeToggle from '../settings/ThemeToggle.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
 
   const i18n = getI18n();
 </script>

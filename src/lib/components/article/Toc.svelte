@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { TocEntry } from '$lib/server/content/types';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import type { TocEntry } from '#lib/server/content/types.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
 
   /** `inline`: collapsible box in the text flow. `sidebar`: sticky list that tracks the heading in view. */
   let { toc, variant = 'inline' }: { toc: TocEntry[]; variant?: 'inline' | 'sidebar' } = $props();

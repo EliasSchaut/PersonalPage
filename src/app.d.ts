@@ -1,5 +1,5 @@
-import type { Locale } from '$lib/i18n';
-import type { ThemePreference } from '$lib/theme.svelte';
+import type { Locale } from '#lib/i18n/index.ts';
+import type { ThemePreference } from '#lib/theme.svelte.ts';
 
 declare global {
   namespace App {

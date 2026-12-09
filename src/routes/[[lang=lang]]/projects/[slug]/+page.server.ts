@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
-import { getProject, getProjectArticles, toProjectMeta } from '$lib/server/content/projects';
+import { getProject, getProjectArticles, toProjectMeta } from '#lib/server/content/projects.ts';
 
 export const load: PageServerLoad = ({ locals, params }) => {
   const project = getProject(locals.locale, params.slug);

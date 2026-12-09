@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { getTheme } from '$lib/theme.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import { getTheme } from '#lib/theme.svelte.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import SunIcon from '~icons/heroicons/sun';
   import MoonIcon from '~icons/heroicons/moon';
   import ComputerDesktopIcon from '~icons/heroicons/computer-desktop';

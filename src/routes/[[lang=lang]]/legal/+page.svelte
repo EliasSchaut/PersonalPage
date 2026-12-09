@@ -1,9 +1,9 @@
 <script lang="ts">
-  import SeoHead from '$lib/components/SeoHead.svelte';
-  import Card from '$lib/components/Card.svelte';
-  import Faq from '$lib/components/Faq.svelte';
-  import { site } from '$lib/data/socials';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import SeoHead from '#lib/components/SeoHead.svelte';
+  import Card from '#lib/components/Card.svelte';
+  import Faq from '#lib/components/Faq.svelte';
+  import { site } from '#lib/data/socials.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
   import IdentificationIcon from '~icons/heroicons/identification';
   import ClipboardDocumentCheckIcon from '~icons/heroicons/clipboard-document-check';
 

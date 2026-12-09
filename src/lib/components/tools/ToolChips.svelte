@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { toolById } from '$lib/data/tools';
+  import { toolById } from '#lib/data/tools.ts';
   import ToolChip from './ToolChip.svelte';
 
   /** Chips for a list of tool ids (unknown ids are skipped). */

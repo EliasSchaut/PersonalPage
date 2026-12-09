@@ -1,7 +1,7 @@
 import { redirect } from '@sveltejs/kit';
 import type { Handle } from '@sveltejs/kit/hooks';
-import { BCP47, LOCALE_COOKIE, localeFromPath, normalizeLocale } from '$lib/i18n';
-import { parseTheme, THEME_COOKIE } from '$lib/theme.svelte';
+import { BCP47, LOCALE_COOKIE, localeFromPath, normalizeLocale } from '#lib/i18n/index.ts';
+import { parseTheme, THEME_COOKIE } from '#lib/theme.svelte.ts';
 
 export const handle: Handle = async ({ event, resolve }) => {
   const { pathname } = event.url;

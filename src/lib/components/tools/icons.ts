@@ -1,5 +1,5 @@
 /**
- * Simple Icons used by `$lib/data/tools`. unplugin-icons needs static import paths, so every
+ * Simple Icons used by `#lib/data/tools.ts`. unplugin-icons needs static import paths, so every
  * icon is listed here once; `tools.test.ts` checks that each tool's `icon` has an entry.
  * All glyphs render in `currentColor`, so they follow the theme.
  */

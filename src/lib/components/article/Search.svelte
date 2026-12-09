@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import type { SearchDoc } from '$lib/server/content/types';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import type { SearchDoc } from '#lib/server/content/types.ts';
   import MagnifyingGlassIcon from '~icons/heroicons/magnifying-glass';
 
   let {

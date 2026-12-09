@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { LOCALES, LOCALE_COOKIE, localePath, type Locale } from '$lib/i18n';
-  import { getI18n } from '$lib/i18n/context.svelte';
+  import { LOCALES, LOCALE_COOKIE, localePath, type Locale } from '#lib/i18n/index.ts';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
 
   const i18n = getI18n();
 

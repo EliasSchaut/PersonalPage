@@ -1,10 +1,10 @@
 <script lang="ts">
-  import SeoHead from '$lib/components/SeoHead.svelte';
-  import Header from '$lib/components/layout/Header.svelte';
-  import ProjectTile from '$lib/components/project/ProjectTile.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import { site } from '$lib/data/socials';
-  import type { ProjectKind } from '$lib/server/content/types';
+  import SeoHead from '#lib/components/SeoHead.svelte';
+  import Header from '#lib/components/layout/Header.svelte';
+  import ProjectTile from '#lib/components/project/ProjectTile.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import { site } from '#lib/data/socials.ts';
+  import type { ProjectKind } from '#lib/server/content/types.ts';
   import ArchiveBoxIcon from '~icons/heroicons/archive-box';
   import ArrowTopRightOnSquareIcon from '~icons/heroicons/arrow-top-right-on-square';
 

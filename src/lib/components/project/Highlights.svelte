@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { ProjectHighlight } from '$lib/server/content/types';
+  import type { ProjectHighlight } from '#lib/server/content/types.ts';
   import ArrowTopRightOnSquareIcon from '~icons/heroicons/arrow-top-right-on-square';
 
   let { highlights }: { highlights: ProjectHighlight[] } = $props();

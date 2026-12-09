@@ -1,8 +1,8 @@
 <script lang="ts">
   import Avatar from '../Avatar.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import { site } from '$lib/data/socials';
-  import { CV_URL } from '$lib/data/journey';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import { site } from '#lib/data/socials.ts';
+  import { CV_URL } from '#lib/data/journey.ts';
   import ArrowDownTrayIcon from '~icons/heroicons/arrow-down-tray';
   import EnvelopeIcon from '~icons/heroicons/envelope';
 

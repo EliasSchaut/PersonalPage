@@ -1,12 +1,12 @@
 <script lang="ts">
-  import SeoHead from '$lib/components/SeoHead.svelte';
-  import Article from '$lib/components/article/Article.svelte';
-  import Toc from '$lib/components/article/Toc.svelte';
-  import PrevNext from '$lib/components/article/PrevNext.svelte';
-  import Badge from '$lib/components/Badge.svelte';
-  import NewsletterForm from '$lib/components/NewsletterForm.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import { tagHref, tagSlug } from '$lib/tags';
+  import SeoHead from '#lib/components/SeoHead.svelte';
+  import Article from '#lib/components/article/Article.svelte';
+  import Toc from '#lib/components/article/Toc.svelte';
+  import PrevNext from '#lib/components/article/PrevNext.svelte';
+  import Badge from '#lib/components/Badge.svelte';
+  import NewsletterForm from '#lib/components/NewsletterForm.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import { tagHref, tagSlug } from '#lib/tags.ts';
   import ArrowLeftIcon from '~icons/heroicons/arrow-left';
 
   let { data } = $props();

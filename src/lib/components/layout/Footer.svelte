@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import { site } from '$lib/data/socials';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import { site } from '#lib/data/socials.ts';
 
   const i18n = getI18n();
   const year = new Date().getFullYear();

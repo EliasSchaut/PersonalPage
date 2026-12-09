@@ -1,13 +1,13 @@
 <script lang="ts">
-  import SeoHead from '$lib/components/SeoHead.svelte';
-  import Article from '$lib/components/article/Article.svelte';
-  import Badge from '$lib/components/Badge.svelte';
-  import Card from '$lib/components/Card.svelte';
-  import ToolChips from '$lib/components/tools/ToolChips.svelte';
-  import Highlights from '$lib/components/project/Highlights.svelte';
-  import ArticleList from '$lib/components/project/ArticleList.svelte';
-  import { getI18n } from '$lib/i18n/context.svelte';
-  import { tagHref, tagSlug } from '$lib/tags';
+  import SeoHead from '#lib/components/SeoHead.svelte';
+  import Article from '#lib/components/article/Article.svelte';
+  import Badge from '#lib/components/Badge.svelte';
+  import Card from '#lib/components/Card.svelte';
+  import ToolChips from '#lib/components/tools/ToolChips.svelte';
+  import Highlights from '#lib/components/project/Highlights.svelte';
+  import ArticleList from '#lib/components/project/ArticleList.svelte';
+  import { getI18n } from '#lib/i18n/context.svelte.ts';
+  import { tagHref, tagSlug } from '#lib/tags.ts';
   import ArrowLeftIcon from '~icons/heroicons/arrow-left';
   import ArrowTopRightOnSquareIcon from '~icons/heroicons/arrow-top-right-on-square';
   import InformationCircleIcon from '~icons/heroicons/information-circle';
