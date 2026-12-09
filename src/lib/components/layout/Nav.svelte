@@ -11,7 +11,9 @@
 <nav class="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:px-10">
   <a href={i18n.path('/')} class="flex items-center gap-3">
     <Avatar size="small" />
-    <span class="text-grad hidden font-display text-lg font-extrabold select-none xs:inline">
+    <span
+      class="text-grad text-grad-flow hidden font-display text-lg font-extrabold select-none xs:inline"
+    >
       Elias Schaut
     </span>
   </a>

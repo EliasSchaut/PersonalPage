@@ -1,6 +1,21 @@
 import { fail } from '@sveltejs/kit';
-import type { Actions } from './$types';
+import type { Actions, PageServerLoad } from './$types';
 import { sendContactMail, validateContact } from '$lib/server/mail';
+import { getArticleMetas, getTags } from '$lib/server/content';
+import { getFeaturedProject, getProjectMetas } from '$lib/server/content/projects';
+
+export const load: PageServerLoad = ({ locals }) => {
+  const articles = getArticleMetas(locals.locale);
+  return {
+    latest: articles[0],
+    featured: getFeaturedProject(locals.locale),
+    counts: {
+      projects: getProjectMetas(locals.locale).length,
+      articles: articles.length,
+      tags: getTags(locals.locale).length,
+    },
+  };
+};
 
 export const actions: Actions = {
   contact: async ({ request }) => {
