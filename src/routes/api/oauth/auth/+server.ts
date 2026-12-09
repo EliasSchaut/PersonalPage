@@ -28,5 +28,5 @@ export const GET: RequestHandler = ({ url, cookies }) => {
     scope: GITHUB_OAUTH_SCOPE ?? 'public_repo',
     state,
   });
-  redirect(302, `https://github.com/login/oauth/authorize?${params}`);
+  redirect(302, `https://github.com/login/oauth/authorize?${params}`, { external: true });
 };
