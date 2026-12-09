@@ -1,10 +1,9 @@
-import { error } from '@sveltejs/kit';
+import { redirect } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
-import { getArticlesByTag, getTags } from '$lib/server/content';
+import { localePath } from '$lib/i18n';
+import { tagHref } from '$lib/tags';
 
+// Tags are filters on the article list now; keep old links working.
 export const load: PageServerLoad = ({ locals, params }) => {
-  const slug = params.tag.toLowerCase();
-  const info = getTags(locals.locale).find((t) => t.slug === slug);
-  if (!info) error(404);
-  return { tag: info, articles: getArticlesByTag(locals.locale, slug) };
+  redirect(308, localePath(locals.locale, tagHref(params.tag.toLowerCase())));
 };

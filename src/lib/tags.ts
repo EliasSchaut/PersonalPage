@@ -7,3 +7,8 @@ export function tagSlug(tag: string): string {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 }
+
+/** Article list filtered by a tag (`/articles?tag=meta`); pass it through `i18n.path`. */
+export function tagHref(slug: string): string {
+  return `/articles?tag=${encodeURIComponent(slug)}`;
+}

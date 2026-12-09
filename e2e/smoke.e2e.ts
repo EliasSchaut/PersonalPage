@@ -5,11 +5,12 @@ test.describe('pages', () => {
     '/',
     '/de',
     '/about',
+    '/de/about',
     '/projects',
+    '/projects/kit-gamejam',
+    '/de/projects/kit-gamejam',
     '/articles',
     '/de/articles',
-    '/articles/tags',
-    '/articles/tags/meta',
     '/legal',
     '/kofi',
     '/newsletter',
@@ -25,7 +26,9 @@ test.describe('pages', () => {
   test('home shows typewriter intro', async ({ page }) => {
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText("I'm Elias Lorenz Schaut");
-    await expect(page.getByText('I build apps to improve communities')).toBeVisible();
+    await expect(page.getByText('Building tools for communities')).toBeVisible();
+    await expect(page.getByText('Latest article')).toBeVisible();
+    await expect(page.getByText('Featured project')).toBeVisible();
   });
 
   test('old imprint and privacy urls redirect to the legal page', async ({ page }) => {
@@ -53,7 +56,7 @@ test.describe('articles', () => {
     await page.goto('/articles/bday24');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bday 24');
     await expect(page.getByText(/min read/)).toBeVisible();
-    await expect(page.getByRole('navigation', { name: 'Contents' })).toBeVisible();
+    await expect(page.getByRole('navigation', { name: 'Contents' }).first()).toBeVisible();
   });
 
   test('german article renders and MDC markup was converted', async ({ page }) => {
@@ -75,13 +78,28 @@ test.describe('articles', () => {
     );
     await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
       'content',
-      'https://schaut.dev/articles/covers/Bday24.png',
+      'https://schaut.dev/articles/covers/Bday24.jpg',
     );
   });
 
-  test('tag page lists tagged articles', async ({ page }) => {
+  test('tag filter toggles in place and combines with search', async ({ page }) => {
+    await page.goto('/articles');
+    const all = await page.locator('main nav li').count();
+    const chip = page.locator('main a.badge', { hasText: /^Meta/ }).first();
+    await chip.click();
+    await expect(page).toHaveURL(/\?tag=meta$/);
+    await expect(chip).toHaveAttribute('aria-current', 'true');
+    const tagged = await page.locator('main nav li').count();
+    expect(tagged).toBeLessThan(all);
+    await page.getByPlaceholder('Search articles …').fill('Metagame 24');
+    await expect.poll(() => page.locator('main nav li').count()).toBeLessThanOrEqual(tagged);
+    await chip.click();
+    await expect(page).toHaveURL(/\/articles$/);
+  });
+
+  test('old tag pages redirect to the filtered list', async ({ page }) => {
     await page.goto('/articles/tags/meta');
-    expect(await page.locator('main li a[href^="/articles/"]').count()).toBeGreaterThan(2);
+    await expect(page).toHaveURL(/\/articles\?tag=meta$/);
   });
 
   test('search filters the article list', async ({ page }) => {
@@ -90,6 +108,43 @@ test.describe('articles', () => {
     await page.getByPlaceholder('Search articles …').fill('Metagame 24');
     await expect.poll(() => page.locator('main nav li').count()).toBeLessThan(before);
     await expect(page.locator('main nav li').first()).toContainText('Metagame 24');
+  });
+});
+
+test.describe('projects', () => {
+  test('overview lists the activities and filters by kind', async ({ page }) => {
+    await page.goto('/projects');
+    const tiles = page.locator('main ul > li article');
+    expect(await tiles.count()).toBeGreaterThanOrEqual(6);
+    await page.getByRole('button', { name: 'Tinkering' }).click();
+    await expect.poll(() => tiles.count()).toBeLessThan(6);
+  });
+
+  test('project page shows story, highlights and tools', async ({ page }) => {
+    await page.goto('/projects/kit-gamejam');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('KIT GameJam');
+    await expect(page.getByRole('link', { name: 'Bubble Trubble' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Godot Engine' })).toBeVisible();
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      'href',
+      'https://schaut.dev/projects/kit-gamejam',
+    );
+  });
+
+  test('unknown project is a 404', async ({ page }) => {
+    const res = await page.goto('/projects/does-not-exist');
+    expect(res?.status()).toBe(404);
+  });
+});
+
+test.describe('about', () => {
+  test('journey filter and grouped tools render', async ({ page }) => {
+    await page.goto('/about');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Volunteer, developer');
+    const before = await page.locator('main ol > li').count();
+    await page.getByRole('button', { name: 'Volunteering' }).click();
+    await expect.poll(() => page.locator('main ol > li').count()).toBeLessThan(before);
+    await expect(page.getByRole('heading', { name: 'Languages' })).toBeVisible();
   });
 });
 
@@ -103,7 +158,9 @@ test.describe('feeds', () => {
     }
     const sitemap = await request.get('/sitemap.xml');
     expect(sitemap.status()).toBe(200);
-    expect(await sitemap.text()).toContain('https://schaut.dev/de/articles/bday24');
+    const xml = await sitemap.text();
+    expect(xml).toContain('https://schaut.dev/de/articles/bday24');
+    expect(xml).toContain('https://schaut.dev/de/projects/kit-gamejam');
   });
 });
 
@@ -115,7 +172,7 @@ test.describe('settings', () => {
     await page.goto('/articles');
     await page.getByRole('link', { name: 'German' }).click();
     await expect(page).toHaveURL(/\/de\/articles$/);
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('Kreativ-Blog');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Aufgeschrieben');
     const cookie = (await context.cookies()).find((c) => c.name === 'i18n_redirected');
     expect(cookie?.value).toBe('de');
   });
