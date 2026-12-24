@@ -47,7 +47,7 @@
       method="POST"
       action={i18n.path('/newsletter')}
       class="mt-4 flex flex-col gap-3"
-      use:enhance={() => {
+      {@attach enhance(() => {
         sending = true;
         return async ({ result: r, update }) => {
           sending = false;
@@ -57,7 +57,7 @@
             await update();
           }
         };
-      }}
+      })}
     >
       <fieldset class="flex flex-wrap items-center gap-x-3 gap-y-2">
         <legend class="sr-only">{i18n.t('newsletter.language')}</legend>

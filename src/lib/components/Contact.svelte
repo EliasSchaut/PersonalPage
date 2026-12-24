@@ -20,13 +20,13 @@
   class="mx-auto"
   method="POST"
   action="{i18n.path('/')}?/contact"
-  use:enhance={() => {
+  {@attach enhance(() => {
     sending = true;
     return async ({ update }) => {
       await update();
       sending = false;
     };
-  }}
+  })}
 >
   <div class="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
     <div class="sm:col-span-2">

@@ -33,7 +33,7 @@
   <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
     <div class="flex flex-wrap gap-2" role="group" aria-label={i18n.t('articles.tags.filter')}>
       {#each data.tags as tag (tag.slug)}
-        {@const active = activeTag === tag.slug}
+        {const active = $derived(activeTag === tag.slug)}
         <!-- clicking the active tag clears the filter; replacestate + reset=false keep the page still -->
         <a
           class={['badge', active && 'badge-active']}

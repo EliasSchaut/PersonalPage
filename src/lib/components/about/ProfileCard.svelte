@@ -53,7 +53,7 @@
             </a>
           {/each}
         {:else if fact === 'hosting'}
-          {@const [before, after] = i18n.t('about.facts.hosting_value').split('{link}')}
+          {const [before, after] = $derived(i18n.t('about.facts.hosting_value').split('{link}'))}
           {before}<a
             href={site.hosting}
             target="_blank"
