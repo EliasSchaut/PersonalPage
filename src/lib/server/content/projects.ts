@@ -46,7 +46,8 @@ const projectFiles = import.meta.glob('/content/projects/*/*.md', {
 
 function buildProject(locale: Locale, slug: string, source: string): Project {
   const { meta, body } = parseDocument(source, projectFrontmatterSchema);
-  return { ...meta, slug, locale, path: `/projects/${slug}`, html: renderMarkdown(body).html };
+  const { html } = renderMarkdown(body, locale);
+  return { ...meta, slug, locale, path: `/projects/${slug}`, html };
 }
 
 function loadProjects(): Record<Locale, Project[]> {

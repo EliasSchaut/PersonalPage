@@ -15,7 +15,7 @@ export { tagSlug };
 
 function buildArticle(locale: Locale, slug: string, source: string): Article {
   const { meta, body } = parseDocument(source);
-  const rendered = renderMarkdown(body);
+  const rendered = renderMarkdown(body, locale);
   return {
     ...meta,
     slug,

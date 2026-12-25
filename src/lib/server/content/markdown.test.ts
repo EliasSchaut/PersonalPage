@@ -44,6 +44,23 @@ describe('renderMarkdown', () => {
     expect(html).toMatch(/href="\/articles\/bday21"(?![^>]*target)/);
   });
 
+  it('points page links at the locale of the document', () => {
+    const md = '[a](/articles/bday21#x) [b](/articles?tag=meta) <a href="/projects/hardware">c</a>';
+    const de = renderMarkdown(md, 'de').html;
+    expect(de).toContain('href="/de/articles/bday21#x"');
+    expect(de).toContain('href="/de/articles?tag=meta"');
+    expect(de).toContain('href="/de/projects/hardware"');
+    expect(renderMarkdown(md, 'en').html).not.toContain('/de/');
+  });
+
+  it('leaves static files, anchors and external links unprefixed', () => {
+    const { html } = renderMarkdown(
+      '[a](/articles/info.pdf) [b](/articles/magicbox/simulator.html) [c](#x) [d](https://example.com/y)',
+      'de',
+    );
+    expect(html).not.toContain('/de/');
+  });
+
   it('adds lazy loading to images', () => {
     const { html } = renderMarkdown('![alt](/articles/hodor.png)');
     expect(html).toContain('loading="lazy"');

@@ -12,6 +12,7 @@ import { visit } from 'unist-util-visit';
 import { toString as hastToString } from 'hast-util-to-string';
 import type { Root as HastRoot, Element } from 'hast';
 import { z } from 'zod';
+import { DEFAULT_LOCALE, localePath, type Locale } from '#lib/i18n/index.ts';
 import type { TocEntry } from './types';
 
 export const frontmatterSchema = z.object({
@@ -57,7 +58,25 @@ function rehypeCollect(store: { toc: TocEntry[]; plain: string }) {
   };
 }
 
-const processor = (store: { toc: TocEntry[]; plain: string }) =>
+/** Pages exist per locale, static files (anything with an extension) only once. */
+function isPageHref(href: string): boolean {
+  if (!href.startsWith('/') || href.startsWith('//')) return false;
+  return !/\.[a-z0-9]+$/i.test(href.split(/[?#]/)[0]);
+}
+
+/** Content links pages without a prefix; point them at the locale of the document. */
+function rehypeLocalizeLinks(locale: Locale) {
+  return (tree: HastRoot) => {
+    visit(tree, 'element', (node: Element) => {
+      const href = node.properties?.href;
+      if (node.tagName === 'a' && typeof href === 'string' && isPageHref(href)) {
+        node.properties.href = localePath(locale, href);
+      }
+    });
+  };
+}
+
+const processor = (store: { toc: TocEntry[]; plain: string }, locale: Locale) =>
   unified()
     .use(remarkParse)
     .use(remarkGfm)
@@ -69,13 +88,14 @@ const processor = (store: { toc: TocEntry[]; plain: string }) =>
       properties: { className: ['heading-anchor'] },
     })
     .use(rehypeExternalLinks, { target: '_blank', rel: ['noopener', 'noreferrer'] })
+    .use(rehypeLocalizeLinks, locale)
     .use(rehypeCollect, store)
     .use(rehypeStringify, { allowDangerousHtml: true });
 
 /** Render markdown (without frontmatter) to HTML plus derived metadata. */
-export function renderMarkdown(markdown: string): Rendered {
+export function renderMarkdown(markdown: string, locale: Locale = DEFAULT_LOCALE): Rendered {
   const store = { toc: [] as TocEntry[], plain: '' };
-  const file = processor(store).processSync(markdown);
+  const file = processor(store, locale).processSync(markdown);
   const words = store.plain ? store.plain.split(' ').length : 0;
   return { html: String(file), plain: store.plain, toc: store.toc, words };
 }

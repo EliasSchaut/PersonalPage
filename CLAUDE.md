@@ -28,6 +28,7 @@ Personal website schaut.dev — SvelteKit 3 (Svelte 5, runes), Tailwind 4, adapt
 ## Conventions
 
 - Build hrefs with `i18n.path('/x')`, never hardcode `/de`.
+- Links in `content/` stay unprefixed too (`/articles/x`); the markdown pipeline adds `/de` for German documents.
 - Inline HTML in markdown is allowed (`<mark>`, `<br>`); no MDC syntax.
 - Never hold locale/theme in module-level `$state` (SSR leak) — use the context from `+layout.svelte`.
 - `+layout.svelte` picks the main width by route: `narrow` (article lists), `article` (single article, sidebar toc from `lg`), `wide` (everything else).
