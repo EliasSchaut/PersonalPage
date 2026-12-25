@@ -3,13 +3,16 @@
  * Create and start a Listmonk campaign for every article that was ADDED in
  * the last commit and is `published: true` and not older than MAX_AGE_DAYS.
  *
+ * With SLUGS (manual workflow run) it announces those articles instead, in one
+ * campaign per locale, and only sends it when SEND is `true`.
+ *
  * Env: LISTMONK_URL, LISTMONK_API_USER, LISTMONK_API_TOKEN,
  *      LISTMONK_LIST_ID_EN, LISTMONK_LIST_ID_DE, SITE_URL
  *
  * Listmonk API: https://listmonk.app/docs/apis/campaigns/
  */
 import { execSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 
 const MAX_AGE_DAYS = 7;
 const {
@@ -19,6 +22,8 @@ const {
   LISTMONK_LIST_ID_EN,
   LISTMONK_LIST_ID_DE,
   SITE_URL = 'https://schaut.dev',
+  SLUGS = '',
+  SEND,
 } = process.env;
 
 if (!LISTMONK_URL || !LISTMONK_API_USER || !LISTMONK_API_TOKEN) {
@@ -31,6 +36,11 @@ const listId = (value = '') => Number(value.match(/(\d+)\/?$/)?.[1]);
 const listIds = { en: listId(LISTMONK_LIST_ID_EN), de: listId(LISTMONK_LIST_ID_DE) };
 const auth =
   'Basic ' + Buffer.from(`${LISTMONK_API_USER}:${LISTMONK_API_TOKEN}`).toString('base64');
+
+if (SLUGS.trim()) {
+  await announce(SLUGS.split(',').map((s) => s.trim()));
+  process.exit(0);
+}
 
 const added = execSync('git diff --diff-filter=A --name-only HEAD~1 HEAD', { encoding: 'utf8' })
   .split('\n')
@@ -69,6 +79,61 @@ async function setStatus(id, status) {
     body: JSON.stringify({ status }),
   });
   if (!res.ok) throw new Error(`status -> ${res.status} ${await res.text()}`);
+}
+
+/** One campaign per locale for already published articles; a dry run unless SEND is `true`. */
+async function announce(slugs) {
+  const mails = [];
+  for (const locale of ['de', 'en']) {
+    const articles = slugs.map((slug) => {
+      const file = `content/articles/${locale}/${slug}.md`;
+      if (!/^[\w-]+$/.test(slug) || !existsSync(file)) throw new Error(`unknown article ${slug}`);
+      const fm = frontmatter(file);
+      if (fm.published !== 'true') throw new Error(`${file} is not published`);
+      return { ...fm, url: `${SITE_URL}${locale === 'de' ? '/de' : ''}/articles/${slug}` };
+    });
+    const de = locale === 'de';
+    const titles = new Intl.ListFormat(locale).format(articles.map((a) => a.title));
+    const one = articles.length === 1;
+    const label = de
+      ? one
+        ? 'Neuer Artikel'
+        : 'Neue Artikel'
+      : one
+        ? 'New article'
+        : 'New articles';
+    const body = articles
+      .map(
+        (a) =>
+          `<h2>${a.title}</h2>` +
+          (a.cover
+            ? `<p><a href="${a.url}"><img src="${SITE_URL}${a.cover}" alt="" width="240" style="border-radius:8px"></a></p>`
+            : '') +
+          `<p>${a.description ?? ''}</p><p><a href="${a.url}">${de ? 'Weiterlesen' : 'Read more'} →</a></p>`,
+      )
+      .join('');
+    if (!listIds[locale]) throw new Error(`no list id for ${locale}`);
+    const list = await api(`/lists/${listIds[locale]}`);
+    console.log(`[${locale}] list #${list.id} "${list.name}"`);
+    console.log(`[${locale}] subject: ${label}: ${titles}\n${body}\n`);
+    mails.push({
+      name: `${titles} (${locale})`,
+      subject: `${label}: ${titles}`,
+      list: list.id,
+      body,
+    });
+  }
+  if (SEND !== 'true') return console.log('Dry run, nothing sent.');
+  for (const { list, ...mail } of mails) {
+    const campaign = await api('/campaigns', {
+      ...mail,
+      lists: [list],
+      type: 'regular',
+      content_type: 'richtext',
+    });
+    await setStatus(campaign.id, 'running');
+    console.log(`sent campaign #${campaign.id}: ${mail.subject}`);
+  }
 }
 
 for (const file of added) {

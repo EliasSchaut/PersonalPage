@@ -7,6 +7,16 @@ on:
     branches: [main]
     paths:
       - 'content/articles/**'
+  # Announce existing articles by hand, one mail per language with all of them.
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: Article slugs, comma separated (bday25_meta,bday26_meta)
+        required: true
+      send:
+        description: Really send (otherwise only show lists and mails)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -29,3 +39,5 @@ jobs:
           LISTMONK_LIST_ID_EN: ${{ vars.LISTMONK_LIST_ID_EN }}
           LISTMONK_LIST_ID_DE: ${{ vars.LISTMONK_LIST_ID_DE }}
           SITE_URL: https://schaut.dev
+          SLUGS: ${{ inputs.slugs }}
+          SEND: ${{ inputs.send }}
