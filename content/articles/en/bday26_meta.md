@@ -19,9 +19,11 @@ tags:
 
 This is Tom Taylor, first-class space pilot (... in training). He only wanted to take his hot ride for a quick spin, pressed the wrong buttons and slammed into an unknown planet at warp speed. His only connection to the outside world is a radio. Its counterpart was lying conspicuously in the room at my birthday party: the **MagicBox**.
 
+The inspiration was [Lifeline](https://apps.apple.com/us/app/lifeline/id982354972), a text adventure from 2015. There, too, someone named Taylor has crashed in space, and you help them survive via text messages.
+
 ## The MagicBox
 
-In the [previous metagames](/articles/bday24_meta), the riddles were spread all over the venue. This time, a box I built myself tells the story: a 3D-printed cube, 12 cm on each side, with an Arduino Mega inside. It prints Taylor's messages with a thermal printer in its lid, like a receipt.
+In the [previous metagames](/articles?tag=meta), the riddles were spread all over the venue. This time, a box I built myself tells the story: a 3D-printed cube, 12 cm on each side, with an Arduino Mega inside. It prints Taylor's messages with a thermal printer in its lid, like a receipt.
 
 ![3D model of the MagicBox, closed on the left, with its floor removed on the right](/articles/magicbox/box.webp)
 
@@ -166,7 +168,7 @@ A beam of light shoots into the sky and takes Taylor with it, faster and faster,
 
 > *Hey, my saviour, some time has passed, but you actually did it. The beam of light really took me to my home planet. I just popped out of my ball of light and was standing at my front door. [...] I'll focus on my flight training again now, so that something like this doesn't happen twice. A thousand thanks once more, I will never forget this!*
 
-Meanwhile, the LED matrix spells out `DONE`.
+Meanwhile, the LED matrix spells out `DONE`. And the winners received a medal.
 
 ## Behind the scenes
 

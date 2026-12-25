@@ -90,4 +90,8 @@ When the spell was spoken aloud in the main hall, a figure (an actor) with a lon
 
 ---
 
-Thus ended the journey of the Metagame. Ten people participated, but the crafty guests discovered a way to open the cryptex without solving the riddles, skipping straight to the end. In hindsight, the instructions at the start could have been clearer. As feedback, I’ve learned to communicate the goal of such puzzles more effectively in the future. However, we did go through the riddles afterward with those who were interested. I believe it was a lot of fun for everyone involved. If you’re interested in more Metagames, feel free to check out my other [Metagames](/articles/tags/meta).
+Thus ended the journey of the Metagame. Ten people participated, but the crafty guests discovered a way to open the cryptex without solving the riddles, skipping straight to the end. In hindsight, the instructions at the start could have been clearer. As feedback, I’ve learned to communicate the goal of such puzzles more effectively in the future. However, we did go through the riddles afterward with those who were interested. I believe it was a lot of fun for everyone involved.
+
+The story was inspired by [Hades II](https://store.steampowered.com/app/1145350/), which had entered early access a few weeks before my birthday. That is where the gods who stand by your side and Chronos as the villain come from.
+
+If you’re interested in more Metagames, feel free to check out my other [Metagames](/articles/tags/meta).

@@ -90,4 +90,8 @@ Spricht man nun den Spruch laut im Thekenraum spricht, erscheint ein Wesen (Scha
 
 ---
 
-Und so endet die Reise des Metagames. Es haben 10 Personen daran teilgenommen. Jedoch haben die hinterlistigen Gäste herausgefunden, wie man die Kryptex, auch ohne die Lösung zu wissen, öffnen kann. Dadurch haben sie die Rätsel erstmal übersprungen und sind direkt zum Ende gekommen. Allgemein war es für die meisten die Aufgabenstellung zu Beginn nicht klar. Ich nehme mir als Feedback, dass es wichtig ist, Rätsende zu Beginn klar zu kommunizieren, was zu tun ist. Die Rätsel sind wir dennoch mit Interessierten nachträglich noch durchgegangen. Ich denke, es hat den Beteiligten sehr Spaß gemacht. Wenn du dich für weitere Metagames interessierst, schau doch mal bei meinen anderen [Metagames](/articles/tags/meta) vorbei.
+Und so endet die Reise des Metagames. Es haben 10 Personen daran teilgenommen. Jedoch haben die hinterlistigen Gäste herausgefunden, wie man die Kryptex, auch ohne die Lösung zu wissen, öffnen kann. Dadurch haben sie die Rätsel erstmal übersprungen und sind direkt zum Ende gekommen. Allgemein war es für die meisten die Aufgabenstellung zu Beginn nicht klar. Ich nehme mir als Feedback, dass es wichtig ist, Rätsende zu Beginn klar zu kommunizieren, was zu tun ist. Die Rätsel sind wir dennoch mit Interessierten nachträglich noch durchgegangen. Ich denke, es hat den Beteiligten sehr Spaß gemacht.
+
+Inspiriert hat mich dabei [Hades II](https://store.steampowered.com/app/1145350/), das wenige Wochen vor meinem Geburtstag in den Early Access gestartet war. Von dort kommen die Götter, die einem zur Seite stehen, und Chronos als Bösewicht.
+
+Wenn du dich für weitere Metagames interessierst, schau doch mal bei meinen anderen [Metagames](/articles/tags/meta) vorbei.

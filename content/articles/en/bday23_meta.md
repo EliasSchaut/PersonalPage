@@ -136,5 +136,9 @@ But hidden in the cap of the pen was the Ultra Stone.
 ---
 
 That was my metagame for my 23rd birthday. About 10 people took part and most of them had a lot of fun.
+
+I don't remember exactly where the idea came from. It was probably [Zelda: Tears of the Kingdom](https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/), which had come out a few weeks earlier and has Secret Stones as well.
+Collecting powerful stones and putting them all together was surely also inspired by Thanos and his Infinity Stones.
+
 I hope that I was able to give you some inspiration for a metagame with this article.
 If you are interested in other metagames, have a look at my other [metagames](/articles/tags/meta).

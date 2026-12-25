@@ -19,9 +19,11 @@ tags:
 
 Das ist Tom Taylor, erstklassiger Weltraumpilot (... in Ausbildung). Er wollte seinen heißen Schlitten nur einmal kurz testen, hat die falschen Knöpfe gedrückt und sich mit Warp-Speed auf einen fremden Planeten gehämmert. Seine einzige Verbindung nach draußen ist ein Funkgerät. Das Gegenstück dazu lag auffällig im Raum auf meinem Geburtstag: die **MagicBox**.
 
+Das Vorbild dafür war [Lifeline](https://apps.apple.com/de/app/lifeline/id982354972), ein Textadventure von 2015. Auch dort ist jemand namens Taylor im All abgestürzt, und man hilft per Textnachricht beim Überleben.
+
 ## Die MagicBox
 
-Bei den [letzten Metagames](/articles/bday24_meta) waren die Rätsel über das ganze Gelände verteilt. Dieses Mal führt eine selbst gebaute Box durch die Geschichte: ein 3D-gedruckter Würfel mit 12 cm Kantenlänge, in dem ein Arduino Mega steckt. Taylors Nachrichten druckt sie mit einem Thermodrucker im Deckel aus, wie einen Kassenbon.
+Bei den [letzten Metagames](/articles?tag=meta) waren die Rätsel über das ganze Gelände verteilt. Dieses Mal führt eine selbst gebaute Box durch die Geschichte: ein 3D-gedruckter Würfel mit 12 cm Kantenlänge, in dem ein Arduino Mega steckt. Taylors Nachrichten druckt sie mit einem Thermodrucker im Deckel aus, wie einen Kassenbon.
 
 ![3D-Modell der MagicBox, links geschlossen, rechts mit abgenommenem Boden](/articles/magicbox/box.webp)
 
@@ -166,7 +168,7 @@ Ein Lichtstrahl schießt in den Himmel und nimmt Taylor mit, immer schneller, bi
 
 > *Hey, du mein Retter, es ist etwas Zeit vergangen, aber du hast es tatsächlich geschafft. Der Lichtstrahl hat mich tatsächlich zu meinem Heimatplaneten geführt. Ich bin dort einfach aus meinem Lichtball rausgeplatzt und war vor meiner Haustür. [...] Ich werde mich jetzt wieder mehr meiner Flugausbildung widmen, damit sowas nicht noch einmal passiert. Tausend Dank noch einmal, ich werde das nie vergessen!*
 
-Auf der LED-Matrix steht dazu in Leuchtpunkten: `DONE`.
+Auf der LED-Matrix steht dazu in Leuchtpunkten: `DONE`. Und für die Sieger gab es eine Medaille.
 
 ## Hinter den Kulissen
 

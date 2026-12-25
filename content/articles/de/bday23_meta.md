@@ -136,5 +136,9 @@ Aber dort in der Kappe des Stiftes befand sich der Ultra Stone versteckt.
 ---
 
 Das war mein Metagame zu meinem 23. Geburtstag. Ca. 10 Menschen haben daran teilgenommen und es hat den meisten sehr viel Spaß gemacht.
+
+Woher die Idee kam, weiß ich nicht mehr ganz genau. Vermutlich steckt [Zelda: Tears of the Kingdom](https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Spiele/The-Legend-of-Zelda-Tears-of-the-Kingdom-1576884.html) dahinter, das wenige Wochen vorher erschienen war und in dem es ebenfalls Secret Stones gibt.
+Dass man mächtige Steine sammelt und gemeinsam einsetzt, habe ich mir bestimmt auch bei Thanos und seinen Infinity-Steinen abgeschaut.
+
 Ich hoffe, dass ich mit diesem Artikel auch dir eine Inspiration für ein Metagame geben konnte.
 Wenn du dich für weitere Metagames interessierst, schau doch mal bei meinen anderen [Metagames](/articles/tags/meta) vorbei.

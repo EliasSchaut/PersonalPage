@@ -491,6 +491,9 @@
 .prose :where(h1, h2, h3, h4) {
   @apply font-display;
 }
+.prose blockquote strong {
+  @apply font-extrabold text-prime-600 dark:text-prime-300;
+}
 .prose details:not(.not-prose *) {
   @apply my-3 rounded-2xl border border-second-900/10 px-5 py-3 dark:border-white/15;
 }
