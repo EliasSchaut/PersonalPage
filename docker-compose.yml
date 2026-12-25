@@ -13,5 +13,9 @@ services:
       HOST: 0.0.0.0
       # Required by SvelteKit for form actions / CSRF checks behind the reverse proxy
       ORIGIN: ${ORIGIN:-https://schaut.dev}
+      # Newsletter: public values, see https://lists.schaut.app/api/public/lists
+      LISTMONK_URL: https://lists.schaut.app
+      LISTMONK_LIST_DE: 57f6db5f-28f8-4f90-8cac-72fa00650319
+      LISTMONK_LIST_EN: e7ceda21-6d4f-4c5a-af65-e44926338e1a
     ports:
       - '${PORT:-3000}:3000'

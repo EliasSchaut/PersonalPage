@@ -22,11 +22,13 @@ const {
 } = process.env;
 
 if (!LISTMONK_URL || !LISTMONK_API_USER || !LISTMONK_API_TOKEN) {
-  console.log('Listmonk not configured, skipping.');
+  console.log('::warning::Listmonk not configured, no newsletter sent.');
   process.exit(0);
 }
 
-const listIds = { en: Number(LISTMONK_LIST_ID_EN), de: Number(LISTMONK_LIST_ID_DE) };
+/** Accepts `3` as well as the admin URL of the list (`https://…/lists/3`). */
+const listId = (value = '') => Number(value.match(/(\d+)\/?$/)?.[1]);
+const listIds = { en: listId(LISTMONK_LIST_ID_EN), de: listId(LISTMONK_LIST_ID_DE) };
 const auth =
   'Basic ' + Buffer.from(`${LISTMONK_API_USER}:${LISTMONK_API_TOKEN}`).toString('base64');
 
@@ -82,7 +84,7 @@ for (const file of added) {
     continue;
   }
   if (!listIds[locale]) {
-    console.log(`skip ${file}: no list id for ${locale}`);
+    console.log(`::warning::skip ${file}: no list id for ${locale}`);
     continue;
   }
   const url = `${SITE_URL}${locale === 'de' ? '/de' : ''}/articles/${slug}`;

@@ -29,6 +29,6 @@ export const variables = defineEnvVars({
 
   // Newsletter (Listmonk)
   LISTMONK_URL: optional('Base URL of the Listmonk instance.'),
-  LISTMONK_LIST_DE: optional('Listmonk list id for German subscribers.'),
-  LISTMONK_LIST_EN: optional('Listmonk list id for English subscribers.'),
+  LISTMONK_LIST_DE: optional('Listmonk list UUID for German subscribers.'),
+  LISTMONK_LIST_EN: optional('Listmonk list UUID for English subscribers.'),
 });

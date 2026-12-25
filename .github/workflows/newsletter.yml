@@ -23,9 +23,9 @@ jobs:
           node-version: 24
       - run: node scripts/notify-newsletter.mjs
         env:
-          LISTMONK_URL: ${{ secrets.LISTMONK_URL }}
+          LISTMONK_URL: ${{ vars.LISTMONK_URL }}
           LISTMONK_API_USER: ${{ secrets.LISTMONK_API_USER }}
           LISTMONK_API_TOKEN: ${{ secrets.LISTMONK_API_TOKEN }}
-          LISTMONK_LIST_ID_EN: ${{ secrets.LISTMONK_LIST_ID_EN }}
-          LISTMONK_LIST_ID_DE: ${{ secrets.LISTMONK_LIST_ID_DE }}
+          LISTMONK_LIST_ID_EN: ${{ vars.LISTMONK_LIST_ID_EN }}
+          LISTMONK_LIST_ID_DE: ${{ vars.LISTMONK_LIST_ID_DE }}
           SITE_URL: https://schaut.dev

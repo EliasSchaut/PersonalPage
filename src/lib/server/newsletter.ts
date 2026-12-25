@@ -39,6 +39,8 @@ export async function subscribe({
   try {
     const res = await fetch(`${base.replace(/\/$/, '')}/api/public/subscription`, {
       method: 'POST',
+      // A followed redirect turns into a GET and would look like a successful subscription.
+      redirect: 'error',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ email, list_uuids: [list] }),
     });
