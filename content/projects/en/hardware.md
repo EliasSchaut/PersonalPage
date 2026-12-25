@@ -21,7 +21,7 @@ links:
   - label: MagicBox on GitHub
     href: https://github.com/EliasSchaut/MagicBox
   - label: MagicBox story editor
-    href: https://eliasschaut.github.io/MagicBox/editor
+    href: https://eliasschaut.github.io/MagicBox/tools/editor
   - label: PhotoBox on GitHub
     href: https://github.com/EliasSchaut/PhotoBox
 highlights:
@@ -30,14 +30,15 @@ highlights:
     href: https://github.com/EliasSchaut/MagicBox
   - title: Story editor
     subtitle: Node graph in the browser, exports C++
-    href: https://eliasschaut.github.io/MagicBox/editor
+    href: https://eliasschaut.github.io/MagicBox/tools/editor
   - title: PhotoBox
     subtitle: Nuxt 3 · live camera, CUPS printing, QR download
     href: https://github.com/EliasSchaut/PhotoBox
   - title: ButtonMagic
     subtitle: Python scripts for a big button on a Raspberry Pi
     href: https://github.com/EliasSchaut/ButtonMagic
-articles: []
+articles:
+  - bday26_meta
 articleTags: []
 related:
   - web
@@ -46,7 +47,9 @@ related:
 
 ## MagicBox
 
-A 3D-printed box with a 4×4 keypad, an 8×8 LED matrix, an RFID reader and an Arduino Mega inside. It tells a choose-your-own-adventure story: you read a passage, pick an option on the keypad, sometimes enter a PIN, sometimes steer a tiny joystick minigame on the LED matrix, and sometimes hold an NFC tag against the lid to unlock a branch. Stories are written in a browser-based node editor that exports straight to C++ so the box stays free of any runtime interpreter.
+A 3D-printed box with a 4×4 keypad, an 8×8 LED matrix, a thermal printer, an RFID reader and an Arduino Mega inside. It tells a choose-your-own-adventure story: you read a passage, pick an option on the keypad, sometimes enter a PIN, sometimes steer a tiny joystick minigame on the LED matrix, and sometimes hold an NFC tag against the lid to unlock a branch. Stories are written in a browser-based node editor that exports straight to C++ so the box stays free of any runtime interpreter.
+
+Its first big appearance was at the [Bday Metagame 26](/articles/bday26_meta), where you can also play the story in your browser.
 
 ## PhotoBox
 

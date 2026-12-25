@@ -19,6 +19,7 @@ const COVERS = {
   22: { bday: ['#8b5cf6', '#ff66b3'], meta: ['#22c55e', '#12b8de'] },
   23: { bday: ['#f59e0b', '#ef4444'], meta: ['#5b5bff', '#3fd9fa'] },
   24: { bday: ['#ff66b3', '#3fd9fa'], meta: ['#14b8a6', '#8b5cf6'] },
+  26: { bday: ['#ef4444', '#8b5cf6'], meta: ['#1e3a8a', '#14b8a6'] },
 };
 
 function svg(label, caption, [from, to]) {

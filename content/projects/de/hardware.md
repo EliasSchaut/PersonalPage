@@ -21,7 +21,7 @@ links:
   - label: MagicBox auf GitHub
     href: https://github.com/EliasSchaut/MagicBox
   - label: MagicBox Story-Editor
-    href: https://eliasschaut.github.io/MagicBox/editor
+    href: https://eliasschaut.github.io/MagicBox/tools/editor
   - label: PhotoBox auf GitHub
     href: https://github.com/EliasSchaut/PhotoBox
 highlights:
@@ -30,14 +30,15 @@ highlights:
     href: https://github.com/EliasSchaut/MagicBox
   - title: Story-Editor
     subtitle: Node-Graph im Browser, exportiert C++
-    href: https://eliasschaut.github.io/MagicBox/editor
+    href: https://eliasschaut.github.io/MagicBox/tools/editor
   - title: PhotoBox
     subtitle: Nuxt 3 · Live-Kamera, CUPS-Druck, QR-Download
     href: https://github.com/EliasSchaut/PhotoBox
   - title: ButtonMagic
     subtitle: Python-Skripte für einen großen Knopf am Raspberry Pi
     href: https://github.com/EliasSchaut/ButtonMagic
-articles: []
+articles:
+  - bday26_meta
 articleTags: []
 related:
   - web
@@ -46,7 +47,9 @@ related:
 
 ## MagicBox
 
-Eine 3D-gedruckte Box mit 4×4-Keypad, 8×8-LED-Matrix, RFID-Leser und einem Arduino Mega im Inneren. Sie erzählt eine Abenteuergeschichte zum Mitentscheiden: Man liest einen Abschnitt, wählt eine Option auf dem Keypad, gibt manchmal eine PIN ein, steuert manchmal ein kleines Joystick-Minispiel auf der LED-Matrix und hält manchmal einen NFC-Tag an den Deckel, um einen Zweig freizuschalten. Geschichten entstehen in einem Node-Editor im Browser, der direkt nach C++ exportiert, damit die Box ohne Interpreter auskommt.
+Eine 3D-gedruckte Box mit 4×4-Keypad, 8×8-LED-Matrix, Thermodrucker, RFID-Leser und einem Arduino Mega im Inneren. Sie erzählt eine Abenteuergeschichte zum Mitentscheiden: Man liest einen Abschnitt, wählt eine Option auf dem Keypad, gibt manchmal eine PIN ein, steuert manchmal ein kleines Joystick-Minispiel auf der LED-Matrix und hält manchmal einen NFC-Tag an den Deckel, um einen Zweig freizuschalten. Geschichten entstehen in einem Node-Editor im Browser, der direkt nach C++ exportiert, damit die Box ohne Interpreter auskommt.
+
+Ihren ersten großen Auftritt hatte sie beim [Bday Metagame 26](/articles/bday26_meta). Dort kannst du die Geschichte auch im Browser nachspielen.
 
 ## PhotoBox
 

@@ -1,0 +1,2082 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "name": "connectionSearch1",
+      "x": 80,
+      "y": 80,
+      "display": "SUCHE ... ... 1 NEUER KNOTEN GEFUNDEN:\n- Taylor (Addr. 4269)\n\n<T>Tippe eine Adresse zum Verbinden (Nummern beginnen immer mit * und enden mit #)<T>",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "4269",
+      "pinSuccess": 2,
+      "onEnter": ""
+    },
+    {
+      "id": 2,
+      "name": "connected1",
+      "x": 480,
+      "y": 80,
+      "display": "VERBINDUNG AUFBAUEN ...\n...\n...\nVERBINDUNG AUFGEBAUT. \n\n<T>Druecke A) zum Starten (Du kannst immer ABCD) Choices abgeben).<T>",
+      "choices": {
+        "A": 3,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 3,
+      "name": "taylorIntro",
+      "x": 880,
+      "y": 80,
+      "display": "OMG ... OMG ... Ich kann es nicht fassen?!?!\nIch dachte schon, dieses scheiss Ding waere kaputt. Endlich kann ich wieder mit jemandem sprechen. Ich laufe hier schon ewig umher und warte auf Antwort auf meinen Hilferuf, doch jetzt endlich meldet sich jemand. Und ich brauche dringend Hilfe!! Ich bin auf diesem scheiss Planeten abgestuerzt, mein Flieger ist komplett im Arsch! Und hier ist einfach alles eine riesige weisse Wueste. Meine Vorraete sind langsam aufgebraucht und der ganze Sand macht mich leider nicht satt (glaub mir, ich habe es getestet). Wer bist du und wann kommst du mich retten?",
+      "choices": {
+        "A": 4,
+        "B": 4,
+        "C": 4,
+        "D": 4
+      },
+      "choicesEnabled": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 4,
+      "name": "taylorNoText",
+      "x": 1280,
+      "y": 80,
+      "display": "Ach stimmt ja, voll vergessen, dein Drecksding kann nur Choices und PINs uebertragen. Ich habe nie verstanden, warum das so ist. Irgendwas wegen Funkreichweiten oder so. Kp, dann spielen wir halt das Black Story Game uff. Also erstmal zu mir, ich bin Tom Taylor und erstklassiger Weltraumpilot (... in Ausbildung). Ich dachte, ich teste meinen heissen Schlitten einmal kurz und boom, ich druecke irgendwelche falschen Knoepfe und habe mich erstmal mit Warp-Speed auf diesen Planeten gehaemmert. Zum Glueck habe ich nur eine verstauchte Schulter und Schrammen abbekommen. Und wer bist du? A) SpaceMarine B) Ebenfalls Spitzenpilot C) Einwohner in der Naehe D) Du hast gar keinen Plan, was hier abgeht?",
+      "choices": {
+        "A": 5,
+        "B": 6,
+        "C": 7,
+        "D": 8
+      },
+      "choicesEnabled": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 5,
+      "name": "meSpaceMarine",
+      "x": 1680,
+      "y": 80,
+      "display": "Oh aehh, schrieb ich gerade von 'in Ausbildung'? Ich meinte eigentlich vollausgebildet.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 9,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 6,
+      "name": "mePilot",
+      "x": 1680,
+      "y": 230,
+      "display": "Ah, perfekt, ein Gleichgesinnter, dann verstehst du meine Lage ja sicherlich!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 9,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 7,
+      "name": "meNeighbour",
+      "x": 1680,
+      "y": 380,
+      "display": "Oh, dann Hallo, fremdes Wesen. Meine Spezies ist sehr friedlich und seeehr grosszuegig, wenn einem Hilfe angeboten wird. Du wirst es nicht bereuen!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 9,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 8,
+      "name": "meLost",
+      "x": 1680,
+      "y": 530,
+      "display": "Haha, dann sind wir schon zu zweit!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 9,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 9,
+      "name": "taylorWhenHelp",
+      "x": 2080,
+      "y": 80,
+      "display": "Wie dem auch sei, wann kannst du mich abholen kommen?",
+      "choices": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      "choicesEnabled": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 10,
+      "name": "taylorNoHelp",
+      "x": 2480,
+      "y": 80,
+      "display": "Ach scheisse, ich hasse diese dummen only Choices! Ich wuerde sagen, du kommst einfach so schnell wie du kannst und hilfst mir derweil, auf diesem Planeten zurechtzukommen. Ich werde ja schon sehen, wenn du irgendwo landest! Ich sehe da hinten am Horizont naemlich etwas Seltsames. Wie ein gewaltiger schwarzer Fleck im weissen Sand. Da faellt mir ein, du kannst mich tatsaechlich dahin navigieren. Dieses Geraet hat ein eingebautes Sonar und zeigt interessante Orte. Du solltest eine Art Joystick haben. Mit dem kannst du mir sagen, wo ich lang gehen soll. Interessante Punkte blinken auf der Karte. Navigiere mich mal dahin (so als kleines Tutorial)!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 3,
+          "y": 7,
+          "target": 11
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(3,0);"
+    },
+    {
+      "id": 11,
+      "name": "taylorWalkedToCastle",
+      "x": 2880,
+      "y": 80,
+      "display": "Ich stehe jetzt davor! Und oh man, das ist eine riesige schwarze Festung! Ich stehe vor einem massiven, verschlossenen, schwarzen Tor mit allerlei Verzierungen. Links und rechts erstrecken sich hohe dicke Mauern, ich kann nicht sehen, was dahinter ist. Was soll ich tun?\nA) Um Hilfe rufen\nB) Ans Tor klopfen\nC) Um die Mauern herumlaufen\nD) Schau dir das Tor genauer an",
+      "choices": {
+        "A": 12,
+        "B": 13,
+        "C": 14,
+        "D": 16
+      },
+      "choicesEnabled": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapRemoveTarget(3,7);"
+    },
+    {
+      "id": 12,
+      "name": "taylorGateHelp",
+      "x": 3280,
+      "y": 80,
+      "display": "Ich habe mir die Seele aus dem Leib geschrien, aber es scheint keinen zu interessieren. Ich denke, ich schaue mir das Tor naeher an.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 16,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 13,
+      "name": "taylorGateKnock",
+      "x": 3280,
+      "y": 230,
+      "display": "Ah fuck, das Tor ist steinhart. Da bewegt sich nix. Vielleicht finde ich irgendwo einen Mechanismus. Ich schaue mir das Tor mal genauer an!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 16,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 14,
+      "name": "taylorGateWalkAround",
+      "x": 3280,
+      "y": 380,
+      "display": "Ich bin jetzt kurz um die naechste Ecke gerannt und habe geschaut. Es scheint so, als wuerden die Mauern dieses Ding quadratisch umrunden. Ich werde jetzt ganz bestimmt nicht einmal komplett herumlaufen. Ich schaue mir jetzt das Tor mal genauer an!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 16,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 16,
+      "name": "taylorGateLookCloser",
+      "x": 3280,
+      "y": 530,
+      "display": "Dieses Tor zeigt den Aufbau dieser Burg, so wie ich sie jetzt mal nenne. Die Mauern gehen tatsaechlich quadratisch um die Burg herum, ich stehe also sozusagen vor einem Quadrat. Ich sehe an jeder Wand eine Einkerbung. Warte, ich markiere das mal auf der Karte! Zudem sehe ich 3 grosse Walzen, auf denen man drei Zahlen einstellen kann. Ueber den Walzen ist ein seltsames Symbol. Es sieht ungefaehr so aus:\nO X\nO X\nX X\nIch habe keinen Plan, was das zu bedeuten hat. Du kannst mich zu den Markierungen navigieren. Falls du eine Idee hast, welche Zahlen ich einstellen soll, kannst du mir das als PIN schicken, wenn wir vor der Tuer stehen.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 3,
+          "y": 6,
+          "target": 18
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "target": 19
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "target": 20
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "target": 21
+        }
+      ],
+      "mapBlockers": [
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 4
+        },
+        {
+          "x": 2,
+          "y": 5
+        },
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 4
+        },
+        {
+          "x": 3,
+          "y": 5
+        },
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 2
+        },
+        {
+          "x": 5,
+          "y": 3
+        },
+        {
+          "x": 5,
+          "y": 4
+        },
+        {
+          "x": 5,
+          "y": 5
+        }
+      ],
+      "expectedPin": "379",
+      "pinSuccess": 40,
+      "onEnter": "mapTeleportPlayer(0,4);"
+    },
+    {
+      "id": 18,
+      "name": "castleMarker2",
+      "x": 3680,
+      "y": 80,
+      "display": "Ich stehe vor der linken Wand. Ich sehe folgende Einkerbung:\nX O   X X\nX O   X X\nO O  O O",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 19,
+      "name": "castleMarker1",
+      "x": 3680,
+      "y": 228,
+      "display": "Ich stehe vor der rechten Wand. Ich sehe folgende Einkerbung:\nX O   X X\nO O  O O\nO O  O O",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 20,
+      "name": "taylorBackAtGate",
+      "x": 3680,
+      "y": 376,
+      "display": "Ich stehe wieder vor dem Tor mit den drei Walzen und dem seltsamen Symbol:\nO X\nO X\nX X\nHast du mittlerweile eine Ahnung, was der PIN ist? Falls ja, sende ihn mir gerne!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "379",
+      "pinSuccess": 40,
+      "onEnter": ""
+    },
+    {
+      "id": 21,
+      "name": "castleMarker3",
+      "x": 3680,
+      "y": 550,
+      "display": "Ich stehe vor der hinteren Wand. Ich sehe folgende Einkerbung:\nX X   O X\nO O  X O\nO O  O O",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 22,
+      "name": "taylorWalkedDoor",
+      "x": 4080,
+      "y": 80,
+      "display": "Ich glaub, ich traeume, ich stehe in einem Garten! Umrundet von den Schlossmauern ist eine grosse Wiese mit allerlei Blumen und Baeumen. Zwischen diesem ganzen Gestruepp stehen Statuen, und zwar richtig griechische! Ich mache keinen Scherz, das Feigenblatt ist auch dabei. Ich habe sie auf der Karte markiert. Die Baeume habe ich auch mal eingetragen.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 0,
+          "y": 3,
+          "target": 23
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "target": 24
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "target": 25
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "target": 26
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "target": 27
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "target": 28
+        },
+        {
+          "x": 7,
+          "y": 1,
+          "target": 29
+        }
+      ],
+      "mapBlockers": [
+        {
+          "x": 1,
+          "y": 4
+        },
+        {
+          "x": 1,
+          "y": 6
+        },
+        {
+          "x": 2,
+          "y": 3
+        }
+      ],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 23,
+      "name": "chessBishopL1",
+      "x": 4480,
+      "y": 80,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen eines duerren Sportlers. Hier sind vier Zahlen, die ich eingeben kann!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "NoSolution",
+      "pinSuccess": 41,
+      "onEnter": ""
+    },
+    {
+      "id": 24,
+      "name": "chessKnight1",
+      "x": 4480,
+      "y": 254,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen eines wuetend trabenden Rosses. Hier sind vier Zahlen, die ich eingeben kann!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "NoSolution",
+      "pinSuccess": 41,
+      "onEnter": ""
+    },
+    {
+      "id": 25,
+      "name": "chessKingWhite1",
+      "x": 4480,
+      "y": 428,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen eines gut gekleideten Mannes mit einem fiesen, selbstsicheren Grinsen. Hier ist auch eine Tafel mit einem Satz: 'Mein Plan ist gehuetet versteckt unter dem realen Abbild'",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 26,
+      "name": "chessKingBlack1",
+      "x": 4480,
+      "y": 576,
+      "display": "Ich stehe vor einer Obsidianstatue mit dem Aussehen eines gut gekleideten Mannes. Er sieht geschwaecht und aengstlich aus.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 27,
+      "name": "chessRook1",
+      "x": 4480,
+      "y": 724,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen eines strammen Muskelprotzes. Hier sind vier Zahlen, die ich eingeben kann!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "0444",
+      "pinSuccess": 30,
+      "onEnter": ""
+    },
+    {
+      "id": 28,
+      "name": "chessPawn1",
+      "x": 4480,
+      "y": 898,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen eines armen Bettlers. Hier sind vier Zahlen, die ich eingeben kann!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "NoSolution",
+      "pinSuccess": 41,
+      "onEnter": ""
+    },
+    {
+      "id": 29,
+      "name": "chessBishopR1",
+      "x": 4480,
+      "y": 1072,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen eines duerren Sportlers. Hier sind vier Zahlen, die ich eingeben kann!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "NoSolution",
+      "pinSuccess": 41,
+      "onEnter": ""
+    },
+    {
+      "id": 30,
+      "name": "chessRook2",
+      "x": 4880,
+      "y": 80,
+      "display": "AAAAAaaaAAAAh, Hilfe, ich habe nichts getan, ich will nur hier rau... ... puh, ich muss mich erstmal beruhigen. Nachdem ich die Kombination eingegeben habe, ist die Muskelprotz-Statue ploetzlich zum Leben erwacht. Ich habe mich dem Ende nahe gesehen, doch die Statue hat sich einfach umgedreht und ist weiter nach vorne gerannt? Die Obsidianstatue hat sich auch verschoben! Was hat das zu bedeuten?",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 3,
+          "y": 5,
+          "target": 31
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "target": 32
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "target": 33
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "NoSolution",
+      "pinSuccess": 41,
+      "onEnter": "mapRemoveTarget(3,4);\nmapRemoveTarget(4,0);"
+    },
+    {
+      "id": 32,
+      "name": "chessRooks3",
+      "x": 5280,
+      "y": 228,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen eines strammen Muskelprotzes. Hier sind vier Zahlen, die ich eingeben kann!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "NoSolution",
+      "pinSuccess": 41,
+      "onEnter": ""
+    },
+    {
+      "id": 31,
+      "name": "chessKingBlack2",
+      "x": 5280,
+      "y": 80,
+      "display": "Ich stehe vor einer Obsidianstatue mit dem Aussehen eines gut gekleideten Mannes. Er sieht noch aengstlicher aus als vorher.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 33,
+      "name": "chessPawn2",
+      "x": 5280,
+      "y": 402,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen einer armen Bettlerin. Hier sind vier Zahlen, die ich eingeben kann!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "6575",
+      "pinSuccess": 34,
+      "onEnter": ""
+    },
+    {
+      "id": 34,
+      "name": "chessQueen1",
+      "x": 5680,
+      "y": 80,
+      "display": "Aaahh, es passiert schon wieder, die Bettlerin humpelt an die Mauer, doch, was passiert hier? Die Bettlerin steht ploetzlich aufrecht und hat wohlhabende Kleider an. Die Obsidianstatue hat sich auch wieder verschoben! Ich verstehe ueberhaupt nichts mehr?",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 2,
+          "y": 6,
+          "target": 35
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "target": 36
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "target": 37
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapRemoveTarget(5,6);\nmapRemoveTarget(3,5);"
+    },
+    {
+      "id": 35,
+      "name": "chessKingBlack3",
+      "x": 6080,
+      "y": 80,
+      "display": "Ich stehe vor einer Obsidianstatue mit dem Aussehen eines gut gekleideten Mannes. Er sieht dem Tode nahe aus.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 36,
+      "name": "chessQueen2",
+      "x": 6080,
+      "y": 228,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen einer gut gekleideten Frau. Hier sind vier Zahlen, die ich eingeben kann!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "NoSolution",
+      "pinSuccess": 41,
+      "onEnter": ""
+    },
+    {
+      "id": 37,
+      "name": "chessRook4",
+      "x": 6080,
+      "y": 402,
+      "display": "Ich stehe vor einer Marmorstatue mit dem Aussehen eines strammen Muskelprotzes. Hier sind vier Zahlen, die ich eingeben kann!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "4454",
+      "pinSuccess": 38,
+      "onEnter": ""
+    },
+    {
+      "id": 38,
+      "name": "chessWon",
+      "x": 6480,
+      "y": 80,
+      "display": "Der Muskelprotz bewegt sich wieder und huhh, die Obsidianfigur bricht zusammen und zerfaellt in kleine Stuecke und ahhh ... der ganze .. Boden bebt.. ... Alle Statuen zerfallen, die Baeume reissen aus ihren Wurzeln ......... Puh, alles hat sich beruhigt. Der schoene Garten ist nunmehr eine Ruine seiner selbst, alles ist zerstoert, aaaaber aus dem zerfallenen, gut gekleideten Marmormann ist ein seltsames Konstrukt hervorgetreten. Soll ich mir das mal anschauen A)?",
+      "choices": {
+        "A": 42,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapClearTargets();\nmapClearBlockers();"
+    },
+    {
+      "id": 40,
+      "name": "TaylorOpenedDoor",
+      "x": 3680,
+      "y": 698,
+      "display": "OMG, das Tor oeffnet sich!?! Keine Ahnung, wie du darauf gekommen bist? Egal, jetzt sind wir drin und omg ...",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 22,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapClearBlockers();\nmapClearTargets();\nmapTeleportPlayer(0, 3);"
+    },
+    {
+      "id": 41,
+      "name": "chessDummyNode",
+      "x": 4880,
+      "y": 356,
+      "display": "Hier solltest du eigentlich nicht landen, dein Abenteuer wird zurueckgesetzt.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 22,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 42,
+      "name": "taylorBeam",
+      "x": 6880,
+      "y": 80,
+      "display": "Ich stehe jetzt davor. Es sieht aus wie eine grosse Sendeantenne, aber natuerlich gibt es wieder 4 Zahlen einzugeben. Auf der Bedientafel steht zudem: \"Finde 'Derselbe Song nochmal'\". Kannst du mir noch einmal helfen, du bist so krass darin!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "3947",
+      "pinSuccess": 43,
+      "onEnter": ""
+    },
+    {
+      "id": 43,
+      "name": "taylorBeamActivated",
+      "x": 7280,
+      "y": 80,
+      "display": "Es hat geklappt, die Antenne faengt an zu surren und ... aah zu hell ... sie strahlt einen riesen Beam aus, alles ist soo hell .. ... What, wo bin ich? Da, wo gerade noch der zerstoerte Garten war, ist jetzt einfach nur noch blaues Licht und ploetzlich gibt es 4 Tore, eins pro Seite an den quadratischen Waenden. Ich habe alles auf der Karte markiert. An der Antenne kann ich wohl nichts mehr tun, navigiere mich durch eines der Tore.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 0,
+          "y": 3,
+          "target": 45
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "target": 46
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "target": 46
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "target": 46
+        }
+      ],
+      "mapBlockers": [
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 4
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 4
+        },
+        {
+          "x": 0,
+          "y": 5
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 7
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 5,
+          "y": 0
+        },
+        {
+          "x": 6,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 1
+        },
+        {
+          "x": 7,
+          "y": 2
+        },
+        {
+          "x": 7,
+          "y": 3
+        },
+        {
+          "x": 7,
+          "y": 5
+        },
+        {
+          "x": 7,
+          "y": 6
+        },
+        {
+          "x": 1,
+          "y": 7
+        },
+        {
+          "x": 2,
+          "y": 7
+        },
+        {
+          "x": 3,
+          "y": 7
+        },
+        {
+          "x": 5,
+          "y": 7
+        },
+        {
+          "x": 6,
+          "y": 7
+        },
+        {
+          "x": 7,
+          "y": 7
+        }
+      ],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(3, 2);"
+    },
+    {
+      "id": 45,
+      "name": "beamWalkSuccess1",
+      "x": 7680,
+      "y": 80,
+      "display": "Ich gehe durch das Tor, ich bin ploetzlich wieder vor der Antenne. Die Antenne macht ein SURR. Alles leuchtet irgendwie heller?!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 7,
+          "y": 4,
+          "target": 47
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "target": 46
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(3, 2);"
+    },
+    {
+      "id": 46,
+      "name": "beamWalkFail",
+      "x": 7680,
+      "y": 304,
+      "display": "Ich gehe durch das Tor, ich bin ploetzlich wieder vor der Antenne. Die Antenne macht ein KLONG und alles leuchtet normal.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 0,
+          "y": 3,
+          "target": 45
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "target": 51
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "target": 51
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "target": 51
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(3, 2);"
+    },
+    {
+      "id": 47,
+      "name": "beamWalkSuccess2",
+      "x": 8080,
+      "y": 80,
+      "display": "Ich gehe durch das Tor, ich bin ploetzlich wieder vor der Antenne. Die Antenne macht ein SUUUUURR. Alles leuchtet etwas heller?!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 3,
+          "y": 0,
+          "target": 48
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "target": 46
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(3, 2);"
+    },
+    {
+      "id": 48,
+      "name": "beamWalkSuccess3",
+      "x": 8480,
+      "y": 80,
+      "display": "Ich gehe durch das Tor, ich bin ploetzlich wieder vor der Antenne. Die Antenne macht ein SUUUUUUURR. Alles leuchtet deutlich heller?!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 0,
+          "y": 3,
+          "target": 49
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "target": 46
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(3, 2);"
+    },
+    {
+      "id": 49,
+      "name": "beamWalkSuccess4",
+      "x": 8880,
+      "y": 80,
+      "display": "Ich gehe durch das Tor, ich bin ploetzlich wieder vor der Antenne. Die Antenne macht ein SUUUAAUUUURR. Alles leuchtet viel heller?!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 4,
+          "y": 7,
+          "target": 50
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "target": 46
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(3, 2);"
+    },
+    {
+      "id": 50,
+      "name": "beamWalkSuccess5",
+      "x": 9280,
+      "y": 80,
+      "display": "Ich gehe durch das Tor, ich bin ploetzlich wieder vor der Antenne. Die Antenne macht ein SUUUAAUUAUUAUURR. Alles leuchtet extrem hell?!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 4,
+          "y": 7,
+          "target": 52
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(3, 2);"
+    },
+    {
+      "id": 51,
+      "name": "beamWalkAuto",
+      "x": 8080,
+      "y": 304,
+      "display": "",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 46,
+      "nextEnabled": true,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 52,
+      "name": "beamWalkSuccess6",
+      "x": 9680,
+      "y": 80,
+      "display": "Ich gehe durch das Tor, ich bin ploetzlich wieder vor der Antenne. Die Antenne macht ein SUUAAAUAUAUAUAUAUUUAUAUAUAAUUURR. Ich kann fast nichts mehr sehen?!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 7,
+          "y": 4,
+          "target": 53
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "target": 46
+        }
+      ],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(3, 2);"
+    },
+    {
+      "id": 53,
+      "name": "beamTrulyActive",
+      "x": 10080,
+      "y": 80,
+      "display": "SUUAAAUAUAUAUAUAUUUAUAUAUAUAAUAUAUAUUAUAUAAUUURR. Die Tore sind verschwunden. Ich sehe gar nichts mehr, alles ist so hell!!!!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [
+        {
+          "x": 3,
+          "y": 3,
+          "target": 54
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "target": 54
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "target": 54
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "target": 54
+        }
+      ],
+      "mapBlockers": [
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 7
+        }
+      ],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapRemoveTarget(0, 3);\nmapRemoveTarget(3, 0);\nmapRemoveTarget(7, 4);\nmapRemoveTarget(4, 7);"
+    },
+    {
+      "id": 54,
+      "name": "beamTeleport",
+      "x": 10480,
+      "y": 80,
+      "display": "Ich bin in die Antenne gegangen. Ploetzlich zieht sich alles Licht zusammen und kommt auf mich zu. Was passiert hier?! Ich bin jetzt gefangen in einem Ball aus Licht. Ich komme hier nicht mehr raus. Zudem bin ich irgendwie in der Antenne. Es klingt ultra weird, aber wuerdest du das hier sehen, waere das dein geringstes Problem. Auf jeden Fall ist hier wieder eine Schaltflaeche mit 6 Raedern, oh man, es endet echt nie ... Ich sehe ebenfalls wieder eine Tafel, diesmal mit folgender Aufschrift: 'Wo lange Stoecke stossen, schaue hinter die Kulissen. Einen kurzen Stock musst du finden'.",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "196936",
+      "pinSuccess": 55,
+      "onEnter": "mapClearTargets();\nmapClearBlockers();"
+    },
+    {
+      "id": 55,
+      "name": "taylorTeleported",
+      "x": 10880,
+      "y": 80,
+      "display": "Moment mal, die Zahlen, die du mir gegeben hast, sind meine Heimatkoordinaten, was hat das zu bedeuten ... ohahehee .. alles ruettelt. Aus der Antenne schiesst ploetzlich ein gewaltiger Lichtstrahl in den Himmel und was ist das ... hilfe .. ich .. bewege .. mich. Ich, gefangen in der Kugel, bewege mich innerhalb des Lichtstrahls gen Himmel .. und zwar immer schneller .. ah, ich sehe den Boden immer kleiner werden .. ich sehe mein Raumschiffwrack .. i.h .. b.n la..g.s.m zu w..t w.g . . .... .. . ........",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 56,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 56,
+      "name": "connectionLost",
+      "x": 11280,
+      "y": 80,
+      "display": "<bzrb> VERBINDUNG VERLOREN ....\nVERSUCHE ERNEUTEN VERBINDUNGSAUFBAU ....\nVERBINDUNGSAUFBAU FEHLGESCHLAGEN ...\nSCANNE ERNEUT ...\n",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 57,
+      "nextEnabled": true,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 57,
+      "name": "connectionSearch2",
+      "x": 11680,
+      "y": 80,
+      "display": "SUCHE ... ... 1 NEUER KNOTEN GEFUNDEN:\n- Taylor (Addr. 31420)\n\n<T>Tippe eine Adresse zum Verbinden (Nummern beginnen immer mit * und enden mit #)<T>",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "31420",
+      "pinSuccess": 58,
+      "onEnter": ""
+    },
+    {
+      "id": 58,
+      "name": "connected2",
+      "x": 12080,
+      "y": 80,
+      "display": "VERBINDUNG AUFBAUEN ...\n...\n...\nVERBINDUNG AUFGEBAUT. \n\n<T>Druecke A) zum Starten (Du kannst immer ABCD) Choices abgeben).<T>",
+      "choices": {
+        "A": 59,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": true,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": false,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    },
+    {
+      "id": 59,
+      "name": "taylorSaved",
+      "x": 12480,
+      "y": 80,
+      "display": "Hey, du mein Retter, es ist etwas Zeit vergangen, aber du hast es tatsaechlich geschafft. Der Lichtstrahl hat mich tatsaechlich zu meinem Heimatplaneten gefuehrt. Ich bin dort einfach aus meinem Lichtball rausgeplatzt und war vor meiner Haustuer. Ein Wunder der Technik. Ich verstehe immer noch nicht, wie du auf all die Loesungen gekommen bist, du scheinst ein richtiges Genie zu sein. Ich werde mich jetzt wieder mehr meiner Flugausbildung widmen, damit sowas nicht noch einmal passiert. Tausend Dank noch einmal, ich werde das nie vergessen!",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": 60,
+      "nextEnabled": true,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 5
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 7
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 5
+        },
+        {
+          "x": 1,
+          "y": 7
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 6
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 5,
+          "y": 0
+        },
+        {
+          "x": 5,
+          "y": 1
+        },
+        {
+          "x": 5,
+          "y": 2
+        },
+        {
+          "x": 5,
+          "y": 3
+        },
+        {
+          "x": 5,
+          "y": 7
+        },
+        {
+          "x": 5,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 6
+        },
+        {
+          "x": 6,
+          "y": 0
+        },
+        {
+          "x": 6,
+          "y": 2
+        },
+        {
+          "x": 6,
+          "y": 3
+        },
+        {
+          "x": 6,
+          "y": 5
+        },
+        {
+          "x": 6,
+          "y": 7
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 3
+        },
+        {
+          "x": 7,
+          "y": 5
+        },
+        {
+          "x": 7,
+          "y": 6
+        },
+        {
+          "x": 7,
+          "y": 7
+        }
+      ],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": "mapTeleportPlayer(4, 4);"
+    },
+    {
+      "id": 60,
+      "name": "finConnection",
+      "x": 12880,
+      "y": 80,
+      "display": "ENDE DER VERBINDUNG",
+      "choices": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      },
+      "choicesEnabled": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "next": null,
+      "nextEnabled": false,
+      "activateMap": true,
+      "mapTargets": [],
+      "mapBlockers": [],
+      "expectedPin": "",
+      "pinSuccess": null,
+      "onEnter": ""
+    }
+  ],
+  "startNodeId": 0,
+  "view": {
+    "panX": -8131.383676496824,
+    "panY": 291.23681372861245,
+    "zoom": 0.8179991742126752
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420">
+<rect width="720" height="420" rx="28" fill="#1b1d4a"/>
+<path d="M90 302V275H180V248" fill="none" stroke="#8f97e8" stroke-width="5"/>
+<path d="M270 302V275H180V248" fill="none" stroke="#8f97e8" stroke-width="5"/>
+<path d="M450 302V275H540V248" fill="none" stroke="#8f97e8" stroke-width="5"/>
+<path d="M630 302V275H540V248" fill="none" stroke="#8f97e8" stroke-width="5"/>
+<path d="M180 172V145H360V118" fill="none" stroke="#8f97e8" stroke-width="5"/>
+<path d="M540 172V145H360V118" fill="none" stroke="#8f97e8" stroke-width="5"/>
+<rect x="30" y="302" width="120" height="76" rx="18" fill="#e0218a"/><text x="90" y="353" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="34" fill="#fff">Error</text>
+<rect x="210" y="302" width="120" height="76" rx="18" fill="#e6e8ff"/><text x="270" y="353" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="38" fill="#1b1d4a">8</text>
+<rect x="390" y="302" width="120" height="76" rx="18" fill="#e6e8ff"/><text x="450" y="353" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="38" fill="#1b1d4a">6</text>
+<rect x="570" y="302" width="120" height="76" rx="18" fill="#e0218a"/><text x="630" y="353" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="34" fill="#fff">Error</text>
+<rect x="120" y="172" width="120" height="76" rx="18" fill="#e6e8ff"/><text x="180" y="223" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="38" fill="#1b1d4a">27</text>
+<rect x="480" y="172" width="120" height="76" rx="18" fill="#e6e8ff"/><text x="540" y="223" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="38" fill="#1b1d4a">42</text>
+<rect x="300" y="42" width="120" height="76" rx="18" fill="#e0218a"/><text x="360" y="93" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="34" fill="#fff">Error</text>
+</svg>

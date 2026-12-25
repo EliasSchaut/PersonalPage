@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 368" width="368" height="368" role="img" aria-label="LED map of the four gates">
+<style>
+.o{fill:#3a1614}.b,.t{fill:#ff3b30}.p{fill:#ffb4a8}
+.t{animation:k 1.2s steps(1) infinite}@keyframes k{50%{fill:#3a1614}}
+@media (prefers-reduced-motion:reduce){.t{animation:none;fill:#ff8a5c}}
+</style>
+<rect width="368" height="368" rx="28" fill="#120b0b"/>
+<circle class="b" cx="44" cy="324" r="15"/>
+<circle class="b" cx="84" cy="324" r="15"/>
+<circle class="b" cx="124" cy="324" r="15"/>
+<circle class="t" cx="164" cy="324" r="15"/>
+<circle class="b" cx="204" cy="324" r="15"/>
+<circle class="b" cx="244" cy="324" r="15"/>
+<circle class="b" cx="284" cy="324" r="15"/>
+<circle class="b" cx="324" cy="324" r="15"/>
+<circle class="b" cx="44" cy="284" r="15"/>
+<circle class="o" cx="84" cy="284" r="15"/>
+<circle class="o" cx="124" cy="284" r="15"/>
+<circle class="o" cx="164" cy="284" r="15"/>
+<circle class="o" cx="204" cy="284" r="15"/>
+<circle class="o" cx="244" cy="284" r="15"/>
+<circle class="o" cx="284" cy="284" r="15"/>
+<circle class="b" cx="324" cy="284" r="15"/>
+<circle class="b" cx="44" cy="244" r="15"/>
+<circle class="o" cx="84" cy="244" r="15"/>
+<circle class="o" cx="124" cy="244" r="15"/>
+<circle class="p" cx="164" cy="244" r="15"/>
+<circle class="o" cx="204" cy="244" r="15"/>
+<circle class="o" cx="244" cy="244" r="15"/>
+<circle class="o" cx="284" cy="244" r="15"/>
+<circle class="b" cx="324" cy="244" r="15"/>
+<circle class="t" cx="44" cy="204" r="15"/>
+<circle class="o" cx="84" cy="204" r="15"/>
+<circle class="o" cx="124" cy="204" r="15"/>
+<circle class="b" cx="164" cy="204" r="15"/>
+<circle class="b" cx="204" cy="204" r="15"/>
+<circle class="o" cx="244" cy="204" r="15"/>
+<circle class="o" cx="284" cy="204" r="15"/>
+<circle class="b" cx="324" cy="204" r="15"/>
+<circle class="b" cx="44" cy="164" r="15"/>
+<circle class="o" cx="84" cy="164" r="15"/>
+<circle class="o" cx="124" cy="164" r="15"/>
+<circle class="b" cx="164" cy="164" r="15"/>
+<circle class="b" cx="204" cy="164" r="15"/>
+<circle class="o" cx="244" cy="164" r="15"/>
+<circle class="o" cx="284" cy="164" r="15"/>
+<circle class="t" cx="324" cy="164" r="15"/>
+<circle class="b" cx="44" cy="124" r="15"/>
+<circle class="o" cx="84" cy="124" r="15"/>
+<circle class="o" cx="124" cy="124" r="15"/>
+<circle class="o" cx="164" cy="124" r="15"/>
+<circle class="o" cx="204" cy="124" r="15"/>
+<circle class="o" cx="244" cy="124" r="15"/>
+<circle class="o" cx="284" cy="124" r="15"/>
+<circle class="b" cx="324" cy="124" r="15"/>
+<circle class="b" cx="44" cy="84" r="15"/>
+<circle class="o" cx="84" cy="84" r="15"/>
+<circle class="o" cx="124" cy="84" r="15"/>
+<circle class="o" cx="164" cy="84" r="15"/>
+<circle class="o" cx="204" cy="84" r="15"/>
+<circle class="o" cx="244" cy="84" r="15"/>
+<circle class="o" cx="284" cy="84" r="15"/>
+<circle class="b" cx="324" cy="84" r="15"/>
+<circle class="b" cx="44" cy="44" r="15"/>
+<circle class="b" cx="84" cy="44" r="15"/>
+<circle class="b" cx="124" cy="44" r="15"/>
+<circle class="b" cx="164" cy="44" r="15"/>
+<circle class="t" cx="204" cy="44" r="15"/>
+<circle class="b" cx="244" cy="44" r="15"/>
+<circle class="b" cx="284" cy="44" r="15"/>
+<circle class="b" cx="324" cy="44" r="15"/>
+</svg>
